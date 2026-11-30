@@ -1,38 +1,38 @@
 {
  "date": "2026-11-30",
- "fetched_at": "2026-11-30T04:07:10Z",
+ "fetched_at": "2026-11-30T08:12:58Z",
  "lookback_hours": 48,
  "sources_total": 36,
- "sources_ok": 12,
- "sources_reached_now": 1,
+ "sources_ok": 34,
+ "sources_reached_now": 34,
  "source_report": [
   {
    "name": "OpenAI",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 1430,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Google DeepMind",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "name": "Google AI",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Google Research",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 100,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Microsoft Research",
@@ -43,223 +43,473 @@
   },
   {
    "name": "Meta Newsroom",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 10,
+   "kept": 1,
+   "error": ""
   },
   {
    "name": "Hugging Face",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 919,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "NVIDIA Blog",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 18,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "AWS Machine Learning",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "MIT Technology Review",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 10,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "The Verge",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 10,
+   "kept": 2,
+   "error": ""
   },
   {
    "name": "TechCrunch",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 20,
+   "kept": 6,
+   "error": ""
   },
   {
    "name": "Ars Technica",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "VentureBeat",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 7,
+   "kept": 2,
+   "error": ""
   },
   {
    "name": "Wired",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 10,
+   "kept": 2,
+   "error": ""
   },
   {
    "name": "The Guardian",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 20,
+   "kept": 10,
+   "error": ""
   },
   {
    "name": "Hacker News",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 16,
+   "kept": 15,
+   "error": ""
   },
   {
    "name": "Simon Willison",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 30,
+   "kept": 3,
+   "error": ""
   },
   {
    "name": "Import AI",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Interconnects",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Latent Space",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Ahead of AI",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "One Useful Thing",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "MIT News",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 50,
+   "kept": 1,
+   "error": ""
   },
   {
    "name": "Wall Street Journal",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 40,
+   "kept": 9,
+   "error": ""
   },
   {
    "name": "Bloomberg",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 14,
+   "kept": 14,
+   "error": ""
   },
   {
    "name": "Financial Times",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 25,
+   "kept": 7,
+   "error": ""
   },
   {
    "name": "New York Times",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 23,
+   "kept": 1,
+   "error": ""
   },
   {
    "name": "CNBC",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 30,
+   "kept": 6,
+   "error": ""
   },
   {
    "name": "The Economist",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 300,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Microsoft News",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 10,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "NVIDIA Newsroom",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Apple Newsroom",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Amazon News",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "fetched": 10,
+   "kept": 1,
+   "error": ""
   },
   {
    "name": "Samsung Newsroom",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 50,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "name": "Salesforce News",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 10,
    "kept": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   }
  ],
  "candidates": [
+  {
+   "title": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_source=rss",
+   "source": "Amazon News",
+   "source_type": "lab",
+   "source_weight": 0.9,
+   "published": "2026-11-30T08:01:16Z",
+   "summary": "New productivity tools, industry-specific capabilities, hybrid AI on HP AI PCs, and more make AWS Quick the place where people and agents get work done together.",
+   "id": 1
+  },
+  {
+   "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+   "source": "The Guardian",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-11-30T08:00:33Z",
+   "summary": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright for an individual’s voice, mannerisms, movements and physical appearance. Continue reading...",
+   "id": 2
+  },
+  {
+   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "source": "Wired",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-11-30T08:00:00Z",
+   "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+   "id": 3
+  },
+  {
+   "title": "Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Intensify",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/horizons-middle-east-africa-11-30-2026-video",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T07:39:26Z",
+   "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the Gulf, pause for lunch in Hong Kong, or start your day in London or Johannesburg. (Source: Bloomberg)",
+   "id": 4
+  },
+  {
+   "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "source": "CNBC",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-11-30T07:27:33Z",
+   "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+   "id": 5
+  },
+  {
+   "title": "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T07:23:28Z",
+   "summary": "Samsung Electronics Co. is preparing to unveil its first humanoid robot as early as the CES technology show in January, marking its entry into a hot area of AI development, according to a person familiar with the plan.",
+   "id": 6
+  },
+  {
+   "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+   "source": "CNBC",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-11-30T07:20:26Z",
+   "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
+   "id": 7
+  },
+  {
+   "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+   "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T07:09:58Z",
+   "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+   "id": 8
+  },
+  {
+   "title": "The $32 Billion Rolex Hunt Is Moving to Reddit",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-32-billion-rolex-hunt-is-moving-to-reddit",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T07:00:11Z",
+   "summary": "Rolex hunters are increasingly heading to Reddit to track down rare timepieces — despite the risk of being ripped off. Irina Anghel explains. (Source: Bloomberg)",
+   "id": 9
+  },
+  {
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "source": "Wired",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-11-30T07:00:00Z",
+   "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+   "id": 10
+  },
+  {
+   "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+   "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+   "source": "Meta Newsroom",
+   "source_type": "lab",
+   "source_weight": 0.9,
+   "published": "2026-11-30T06:28:34Z",
+   "summary": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of pop culture. The post ‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release appeared first on Meta Newsroom .",
+   "id": 11
+  },
+  {
+   "title": "Hear the eerily human AI bots cold calling Australians about their super",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+   "source": "The Guardian",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-11-30T06:00:30Z",
+   "summary": "Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’ Get our breaking news email , free app or daily news podcast Alex sounds like a friendly Australian call centre worker who uses word fillers like “uh” and an audible breath as he pitches a free superannuation health check. Surrounded by background office chatter, he drops in Australian-accented words and phrases – “gotcha”, “fair enough”, “awesome” and “yeah” – to keep the call sounding unscripted. Continue reading...",
+   "id": 12
+  },
+  {
+   "title": "What Spain’s lurch to the right means for the EU",
+   "url": "https://www.ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T06:00:08Z",
+   "summary": "Also in the newsletter: Europe’s opportunity on agentic AI",
+   "id": 13
+  },
+  {
+   "title": "Ibiden Shares Jump on Prospects of Ramped-Up Output Capacity",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/ibiden-shares-jump-on-prospects-of-ramped-up-output-capacity",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T05:53:05Z",
+   "summary": "Shares of Ibiden Co. surged as much as 9.7% after the company said it has agreed with a municipal government to acquire land for new factories, boosting hopes for greater output to feed AI hardware demand.",
+   "id": 14
+  },
+  {
+   "title": "The Economics of a Shrinking Population",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-economics-of-a-shrinking-population",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T05:01:09Z",
+   "summary": "What happens to the global economy when populations stop growing — and how should investors prepare? Merryn Somerset Webb is joined by demographer Paul Morland and George Cooper, founder of Equitile Investments, to explore one of the biggest structural shifts facing the global economy: falling fertility rates and aging populations. They discuss what shrinking workforces and growing numbers of retirees could mean for economic growth, markets and government finances — and how investors might position themselves for a world with fewer young people and dramatically changing patterns of spending…",
+   "id": 15
+  },
+  {
+   "title": "NHS to use AI to identify patients for clinical drug trials in London initiative",
+   "url": "https://www.ft.com/content/39bb51eb-cd14-4ef4-acb8-4799319ab5a2?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T05:00:08Z",
+   "summary": "Tie-up between OneLondon and US start-up Reflection aimed at speeding up recruitment of candidates",
+   "id": 16
+  },
+  {
+   "title": "A new model helps AI and humans team up effectively",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "source": "MIT News",
+   "source_type": "research",
+   "source_weight": 1.0,
+   "published": "2026-11-30T05:00:00Z",
+   "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+   "id": 17
+  },
+  {
+   "title": "Europe’s business schools race to catch up on AI",
+   "url": "https://www.ft.com/content/3c5f164a-98e2-4fcc-b449-95ef16dea93a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T04:30:05Z",
+   "summary": "Despite lagging behind US and Asian rivals in investment, research and industry access, some see a chance to chart a different course",
+   "id": 18
+  },
+  {
+   "title": "A.I. Is His Wingman",
+   "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+   "source": "New York Times",
+   "source_type": "media",
+   "source_weight": 1.1,
+   "published": "2026-11-30T02:41:43Z",
+   "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
+   "id": 19
+  },
+  {
+   "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/operational-risk-to-australian-financial-system-rising-rba-says",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T02:20:00Z",
+   "summary": "Australia’s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
+   "id": 20
+  },
+  {
+   "title": "The Week That Will Show Washington’s AI Party Is Over",
+   "url": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T01:35:00Z",
+   "summary": "Jensen Huang is set to return to the nation’s capital under the harsh scrutiny of congressional oversight and tighter regulation.",
+   "id": 21
+  },
+  {
+   "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/record-dangote-refinery-ipo-offers-blueprint-for-africa-listings",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T01:30:00Z",
+   "summary": "The listing of billionaire Aliko Dangote’s mega oil refinery on Tuesday is set to provide a template for companies seeking to tap the continent’s wealth to finance growth.",
+   "id": 22
+  },
+  {
+   "title": "AI teams need to prove their privacy protections still work as models and permissions change",
+   "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+   "source": "VentureBeat",
+   "source_type": "media",
+   "source_weight": 0.9,
+   "published": "2026-11-30T01:00:00Z",
+   "summary": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production. Read more",
+   "id": 23
+  },
+  {
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-30T00:53:27Z",
+   "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 160 # Comments: 80",
+   "id": 24
+  },
+  {
+   "title": "Singapore Prosus Spinout Targets $100 Million Debut Fund",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/singapore-prosus-spinout-targets-100-million-debut-fund",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-30T00:07:02Z",
+   "summary": "Sitara Capital, a Singapore-based venture firm founded by former Prosus NV executives, unveiled its debut fund targeting $100 million of capital, a rare bright spot in Southeast Asia’s gloomy fundraising climate.",
+   "id": 25
+  },
   {
    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -268,7 +518,7 @@
    "source_weight": 1.1,
    "published": "2026-11-29T23:58:09Z",
    "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these…",
-   "id": 1
+   "id": 26
   },
   {
    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
@@ -278,7 +528,47 @@
    "source_weight": 1.0,
    "published": "2026-11-29T23:43:42Z",
    "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-   "id": 2
+   "id": 27
+  },
+  {
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T23:42:42Z",
+   "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 161 # Comments: 118",
+   "id": 28
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T23:39:37Z",
+   "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 318 # Comments: 132",
+   "id": 29
+  },
+  {
+   "title": "Self-hosted software development factory",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T23:36:19Z",
+   "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 151 # Comments: 61",
+   "id": 30
+  },
+  {
+   "title": "Post-quantum encryption adoption",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T23:31:48Z",
+   "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 228 # Comments: 105",
+   "id": 31
   },
   {
    "title": "Netflix, Fox and Amazon Compete for the Next World Cup",
@@ -288,7 +578,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T23:30:01Z",
    "summary": "The World Cup just set TV records. Why are so many media giants skipping the next one?",
-   "id": 3
+   "id": 32
   },
   {
    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
@@ -298,17 +588,17 @@
    "source_weight": 1.0,
    "published": "2026-11-29T23:03:44Z",
    "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-   "id": 4
+   "id": 33
   },
   {
-   "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-29/dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-11-29T23:00:00Z",
-   "summary": "Almost 3.7 million investors sought shares in Africa’s biggest initial public offering to date, prompting Dangote Petroleum Refinery and Petrochemicals FZE to expand the deal by 30% and raise 2.798 trillion naira ($2.04 billion) for the continent’s largest refinery.",
-   "id": 5
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T23:02:27Z",
+   "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 486 # Comments: 246",
+   "id": 34
   },
   {
    "title": "Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water",
@@ -318,7 +608,17 @@
    "source_weight": 1.2,
    "published": "2026-11-29T23:00:00Z",
    "summary": "A long slump in Hong Kong shares is casting a shadow over the city’s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.",
-   "id": 6
+   "id": 35
+  },
+  {
+   "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-11-29T23:00:00Z",
+   "summary": "Almost 3.7 million investors sought shares in Africa’s biggest initial public offering to date, prompting Dangote Petroleum Refinery and Petrochemicals FZE to expand the deal by 30% and raise 2.798 trillion naira ($2.04 billion) for the continent’s largest refinery.",
+   "id": 36
   },
   {
    "title": "sqlite-utils 4.2.2",
@@ -328,17 +628,7 @@
    "source_weight": 1.1,
    "published": "2026-11-29T22:28:22Z",
    "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-   "id": 7
-  },
-  {
-   "title": "The Week That Will Show Washington’s AI Party Is Over",
-   "url": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-11-29T22:16:00Z",
-   "summary": "Jensen Huang is set to return to the nation’s capital under the harsh scrutiny of congressional oversight and tighter regulation.",
-   "id": 8
+   "id": 37
   },
   {
    "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
@@ -348,7 +638,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T22:00:05Z",
    "summary": "The cloud-computing giant is gearing up to sell chips to other companies but must persuade them its silicon is good enough.",
-   "id": 9
+   "id": 38
   },
   {
    "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
@@ -358,7 +648,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T22:00:00Z",
    "summary": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill. Read more",
-   "id": 10
+   "id": 39
   },
   {
    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -368,7 +658,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T21:54:57Z",
    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-   "id": 11
+   "id": 40
   },
   {
    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
@@ -378,7 +668,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T21:46:02Z",
    "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 237 # Comments: 133",
-   "id": 12
+   "id": 41
   },
   {
    "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -388,7 +678,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T21:43:48Z",
    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-   "id": 13
+   "id": 42
   },
   {
    "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
@@ -398,7 +688,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T21:38:00Z",
    "summary": "The deal, which would be the biggest ever, could come before the end of the year.",
-   "id": 14
+   "id": 43
   },
   {
    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
@@ -408,7 +698,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T21:29:31Z",
    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-   "id": 15
+   "id": 44
   },
   {
    "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
@@ -418,7 +708,17 @@
    "source_weight": 1.2,
    "published": "2026-11-29T20:27:00Z",
    "summary": "The Nvidia selloff could be an early warning of financial trouble ahead.",
-   "id": 16
+   "id": 45
+  },
+  {
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T19:54:02Z",
+   "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 400 # Comments: 356",
+   "id": 46
   },
   {
    "title": "Why I can't sell you a €1 email inbox",
@@ -427,8 +727,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-11-29T18:35:02Z",
-   "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 611 # Comments: 296",
-   "id": 17
+   "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 792 # Comments: 345",
+   "id": 47
   },
   {
    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
@@ -438,7 +738,17 @@
    "source_weight": 0.9,
    "published": "2026-11-29T18:28:11Z",
    "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 190 # Comments: 83",
-   "id": 18
+   "id": 48
+  },
+  {
+   "title": "Underrated reasons to be thankful VI",
+   "url": "https://dynomight.net/thanks-6/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T18:03:47Z",
+   "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 179 # Comments: 56",
+   "id": 49
   },
   {
    "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
@@ -448,7 +758,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T18:00:00Z",
    "summary": "After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling.",
-   "id": 19
+   "id": 50
   },
   {
    "title": "AI may not have a soul, but our encounters with it may transform ours | Letter",
@@ -458,7 +768,17 @@
    "source_weight": 1.0,
    "published": "2026-11-29T17:59:01Z",
    "summary": "Rev Colin Fairweather responds to an article on the inner life of artificial intelligence Rev Kevin Deal is right to resist Silicon Valley’s tendency to measure human worth by productivity ( I’m a priest. Silicon Valley’s search for the ‘soul’ of AI is deeply troubling, 21 November ). But I think his account of our relationship with artificial intelligence overlooks something important. I am also a priest, and I regularly use ChatGPT as a partner in thinking. It helps me to clarify half-formed ideas, explore their implications, challenge my assumptions and pursue lines of thought I might…",
-   "id": 20
+   "id": 51
+  },
+  {
+   "title": "Microplastics in household dust",
+   "url": "https://idw-online.de/en/news881452",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-11-29T17:48:42Z",
+   "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 181 # Comments: 191",
+   "id": 52
   },
   {
    "title": "Nearly 2B credentials exposed in a publicly accessible database",
@@ -467,8 +787,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-11-29T17:26:09Z",
-   "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 176 # Comments: 86",
-   "id": 21
+   "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 235 # Comments: 116",
+   "id": 53
   },
   {
    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
@@ -477,8 +797,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-11-29T17:12:02Z",
-   "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 182 # Comments: 67",
-   "id": 22
+   "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 225 # Comments: 72",
+   "id": 54
   },
   {
    "title": "If you want failover to work well, use it often",
@@ -487,8 +807,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-11-29T17:02:54Z",
-   "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 266 # Comments: 68",
-   "id": 23
+   "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 385 # Comments: 89",
+   "id": 55
   },
   {
    "title": "Does the Thought of Deleting Photos Give You Anxiety? You May Be a Digital Hoarder",
@@ -498,7 +818,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T17:00:00Z",
    "summary": "Refusing to clear old files and unread emails leaves people vulnerable to hackers corporate and chronic anxiety",
-   "id": 24
+   "id": 56
   },
   {
    "title": "Opinion | How AI Can Prevent More System Outages",
@@ -508,7 +828,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T16:51:00Z",
    "summary": "The powerful technology can identify choke points in critical infrastructure, rank them and fix them.",
-   "id": 25
+   "id": 57
   },
   {
    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
@@ -518,7 +838,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T16:24:27Z",
    "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 289 # Comments: 78",
-   "id": 26
+   "id": 58
   },
   {
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -528,7 +848,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T15:36:00Z",
    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-   "id": 27
+   "id": 59
   },
   {
    "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
@@ -538,7 +858,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T15:00:11Z",
    "summary": "It seems inevitable that AI will force companies like Gund’s in St Louis to cut staff. But tech replaces jobs, not people The Gund Company, a St Louis manufacturer that has gone more than 75 years without laying off an employee, according to a recent Wall Street Journal story . It’s a heartwarming tale about how management’s commitment to their people and their dedication to doing what’s right by their employees can create a sustainable, profitable organization. The company’s success in retaining its workforce while growing has attracted hundreds of visitors – managers and leaders of other…",
-   "id": 28
+   "id": 60
   },
   {
    "title": "Google account banned due to Gemini usage",
@@ -548,7 +868,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T14:01:07Z",
    "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 495 # Comments: 293",
-   "id": 29
+   "id": 61
   },
   {
    "title": "Your family should have a shared two-factor authentication code",
@@ -558,7 +878,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T13:02:00Z",
    "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 334 # Comments: 117",
-   "id": 30
+   "id": 62
   },
   {
    "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
@@ -568,7 +888,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T13:00:11Z",
    "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created I am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse , sent me an alert that the Guardian opinion desk had been in touch to ask me to write about Muse, Meta’s Hail Mary pass into the agentic AI endzone. Without the staggeringly wasteful surveillance work of an AI agent constantly sorting through my unnavigable emails, I would have missed the commissioning note completely. Continue reading...",
-   "id": 31
+   "id": 63
   },
   {
    "title": "Borland's DOS compilers, rebuilt from their own binaries",
@@ -577,18 +897,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-11-29T12:51:39Z",
-   "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 189 # Comments: 75",
-   "id": 32
-  },
-  {
-   "title": "A.I. Is His Wingman",
-   "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-   "source": "New York Times",
-   "source_type": "media",
-   "source_weight": 1.1,
-   "published": "2026-11-29T12:16:33Z",
-   "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
-   "id": 33
+   "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 229 # Comments: 84",
+   "id": 64
   },
   {
    "title": "Who will reap the riches of the AI Gilded Age?",
@@ -598,7 +908,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T11:00:07Z",
    "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang…",
-   "id": 34
+   "id": 65
   },
   {
    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -608,7 +918,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T10:46:31Z",
    "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 583 # Comments: 291",
-   "id": 35
+   "id": 66
   },
   {
    "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
@@ -618,7 +928,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T10:30:00Z",
    "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that.",
-   "id": 36
+   "id": 67
   },
   {
    "title": "UK Streaming Services Viewers to Pay BBC License Fee, Times Says",
@@ -628,7 +938,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T09:06:56Z",
    "summary": "UK viewers of streaming services including Netflix and Amazon Prime Video will have to pay the BBC license fee under plans to reform the way the public service broadcaster is funded, the Sunday Times reported.",
-   "id": 37
+   "id": 68
   },
   {
    "title": "Get a Cable Modem Go to Jail (1999)",
@@ -638,7 +948,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T08:37:49Z",
    "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 194 # Comments: 85",
-   "id": 38
+   "id": 69
   },
   {
    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
@@ -648,7 +958,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T06:58:25Z",
    "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 181 # Comments: 54",
-   "id": 39
+   "id": 70
   },
   {
    "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
@@ -658,7 +968,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T06:00:03Z",
    "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of announcements of AI-assisted solutions to problems that had stood for decades or more. It didn’t help people’s nerves that in the run-up to the meeting, having already stunned mathematicians by solving the…",
-   "id": 40
+   "id": 71
   },
   {
    "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
@@ -668,7 +978,7 @@
    "source_weight": 1.0,
    "published": "2026-11-29T06:00:02Z",
    "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
-   "id": 41
+   "id": 72
   },
   {
    "title": "AI disruption prompts US law firms to delay private equity deals",
@@ -678,7 +988,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T05:01:08Z",
    "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
-   "id": 42
+   "id": 73
   },
   {
    "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
@@ -688,7 +998,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T05:00:11Z",
    "summary": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
-   "id": 43
+   "id": 74
   },
   {
    "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
@@ -698,7 +1008,7 @@
    "source_weight": 1.2,
    "published": "2026-11-29T05:00:11Z",
    "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
-   "id": 44
+   "id": 75
   },
   {
    "title": "Looking for the Formula to Stop an Apocalypse",
@@ -708,7 +1018,7 @@
    "source_weight": 1.1,
    "published": "2026-11-29T03:49:44Z",
    "summary": "Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.",
-   "id": 45
+   "id": 76
   },
   {
    "title": "Attention Kmart shoppers – music played over the store PA",
@@ -718,7 +1028,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T02:24:23Z",
    "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 434 # Comments: 127",
-   "id": 46
+   "id": 77
   },
   {
    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
@@ -728,7 +1038,7 @@
    "source_weight": 0.9,
    "published": "2026-11-29T01:14:32Z",
    "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 221 # Comments: 104",
-   "id": 47
+   "id": 78
   },
   {
    "title": "PocketBase has moved off GitHub",
@@ -738,7 +1048,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T22:12:15Z",
    "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 382 # Comments: 205",
-   "id": 48
+   "id": 79
   },
   {
    "title": "The importance of understanding what the fuck is going on",
@@ -748,7 +1058,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T21:41:36Z",
    "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 306 # Comments: 183",
-   "id": 49
+   "id": 80
   },
   {
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -758,7 +1068,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T20:45:00Z",
    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "id": 50
+   "id": 81
   },
   {
    "title": "Show HN: I made a tiny live replica of SFO",
@@ -768,7 +1078,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T20:19:37Z",
    "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 538 # Comments: 163",
-   "id": 51
+   "id": 82
   },
   {
    "title": "Gmail \"Send as\" ends January 2027",
@@ -778,7 +1088,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T20:07:37Z",
    "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 546 # Comments: 292",
-   "id": 52
+   "id": 83
   },
   {
    "title": "\"This message has been on the screen for almost two hours now.\"",
@@ -787,8 +1097,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-11-28T18:57:47Z",
-   "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 205 # Comments: 130",
-   "id": 53
+   "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 265 # Comments: 160",
+   "id": 84
   },
   {
    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -798,7 +1108,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T18:54:58Z",
    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-   "id": 54
+   "id": 85
   },
   {
    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
@@ -808,7 +1118,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T18:37:22Z",
    "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading...",
-   "id": 55
+   "id": 86
   },
   {
    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
@@ -818,7 +1128,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T17:53:53Z",
    "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 187 # Comments: 119",
-   "id": 56
+   "id": 87
   },
   {
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -828,7 +1138,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T17:46:47Z",
    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-   "id": 57
+   "id": 88
   },
   {
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -838,7 +1148,7 @@
    "source_weight": 1.1,
    "published": "2026-11-28T17:45:40Z",
    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster…",
-   "id": 58
+   "id": 89
   },
   {
    "title": "Computer Disease (2020)",
@@ -848,7 +1158,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T17:12:25Z",
    "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 233 # Comments: 88",
-   "id": 59
+   "id": 90
   },
   {
    "title": "Google told to cease building Belgian datacentre over lack of planning permit",
@@ -858,7 +1168,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T17:09:41Z",
    "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval. “Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, told the public broadcaster RTBF . Continue reading...",
-   "id": 60
+   "id": 91
   },
   {
    "title": "Smartglasses Are Coming to Work. Is Your Office Ready?",
@@ -868,7 +1178,7 @@
    "source_weight": 1.2,
    "published": "2026-11-28T17:00:00Z",
    "summary": "The wearable devices make it easy to record surreptitiously, raising unique privacy and legal risks for employers.",
-   "id": 61
+   "id": 92
   },
   {
    "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
@@ -878,7 +1188,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T16:00:43Z",
    "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of a modern, “cradle to grave” welfare state, the document will, according to some sources, define what the state can do for young people, those in middle age, and older people. Continue reading...",
-   "id": 62
+   "id": 93
   },
   {
    "title": "Why Strict Privacy Laws Could Make Consumers Share More Personal Data",
@@ -888,7 +1198,7 @@
    "source_weight": 1.2,
    "published": "2026-11-28T16:00:00Z",
    "summary": "Research finds state regulations in California and Virginia made consumers less anxious and more willing to hand over shopping habits.",
-   "id": 63
+   "id": 94
   },
   {
    "title": "Silently degrading the model's capabilities is sabotage",
@@ -898,7 +1208,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T15:55:54Z",
    "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 982 # Comments: 382",
-   "id": 64
+   "id": 95
   },
   {
    "title": "An exhaustive review of design tool hover areas",
@@ -908,7 +1218,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T14:49:00Z",
    "summary": "Article URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas Comments URL: https://news.ycombinator.com/item?id=50678242 Points: 170 # Comments: 22",
-   "id": 65
+   "id": 96
   },
   {
    "title": "AI data center boom strains construction labor across the U.S.",
@@ -918,7 +1228,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T14:00:01Z",
    "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-   "id": 66
+   "id": 97
   },
   {
    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -928,7 +1238,7 @@
    "source_weight": 1.0,
    "published": "2026-11-28T14:00:00Z",
    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-   "id": 67
+   "id": 98
   },
   {
    "title": "Walmart Leans on Value and AI for Holidays",
@@ -938,7 +1248,7 @@
    "source_weight": 1.2,
    "published": "2026-11-28T12:53:54Z",
    "summary": "Walmart says shoppers remain resilient but are being thoughtful about holiday spending, seeking value on everything from meals and toys to fashion and beauty. On Bloomberg This Weekend, Walmart Chief Merchandising Officer Julie Barber tells host Lisa Mateo how the retailer is using its Sparky AI assistant to help customers research gifts, plan meals and shop more conveniently. (Source: Bloomberg)",
-   "id": 68
+   "id": 99
   },
   {
    "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
@@ -948,7 +1258,7 @@
    "source_weight": 1.2,
    "published": "2026-11-28T12:41:48Z",
    "summary": "Alphabet Inc.’s Google has expressed interest in renting more computing capacity from SpaceX, Elon Musk said on social media early Saturday without elaborating.",
-   "id": 69
+   "id": 100
   },
   {
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -958,7 +1268,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T11:57:04Z",
    "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 242 # Comments: 77",
-   "id": 70
+   "id": 101
   },
   {
    "title": "Audible removes download option for purchased audiobooks",
@@ -968,7 +1278,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T11:51:27Z",
    "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1284 # Comments: 478",
-   "id": 71
+   "id": 102
   },
   {
    "title": "Farewell",
@@ -978,7 +1288,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T11:42:26Z",
    "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 983 # Comments: 395",
-   "id": 72
+   "id": 103
   },
   {
    "title": "News Quiz for Nov. 28, 2026",
@@ -988,7 +1298,7 @@
    "source_weight": 1.2,
    "published": "2026-11-28T11:00:00Z",
    "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz.",
-   "id": 73
+   "id": 104
   },
   {
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
@@ -998,7 +1308,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T10:37:40Z",
    "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 961 # Comments: 375",
-   "id": 74
+   "id": 105
   },
   {
    "title": "Diablo II",
@@ -1008,7 +1318,7 @@
    "source_weight": 0.9,
    "published": "2026-11-28T09:54:19Z",
    "summary": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 231 # Comments: 90",
-   "id": 75
+   "id": 106
   },
   {
    "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
@@ -1018,87 +1328,7 @@
    "source_weight": 1.2,
    "published": "2026-11-28T09:38:43Z",
    "summary": "Thailand is set to issue a ban on Monday on exports of chemicals used in rare-earth mining in Myanmar, after elevated arsenic levels in rivers in the north raised a public health alarm.",
-   "id": 76
-  },
-  {
-   "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-   "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-11-28T08:00:34Z",
-   "summary": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to stop them. This week, Mark Zuckerberg’s Meta launched its Muse AI assistant in the UK and is encouraging users to let it shop and make restaurant reservations. The bot is given access to the user’s email if they give it permission, and it can make restaurant bookings and go…",
-   "id": 77
-  },
-  {
-   "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-11-28T07:00:34Z",
-   "summary": "Tech billionaires are taking us for a ride. But new ‘poison pill’ software could help shield human-made creative output from hijacking Grand Theft Auto VI came out on the same day that Anthropic made its stock market debut. I keep thinking about that coincidence. As more than one tech writer has pointed out, the new GTA took 13 years to make, more than $1bn of investment and involved 9,000 sets of human hands, and it will probably be the last blockbuster video game to be fully free of generative AI. On the day of its release, a group chat with my most gaming-minded male friends erupted in…",
-   "id": 78
-  },
-  {
-   "title": "datasette-charts-pie 0.1a0",
-   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-   "source": "Simon Willison",
-   "source_type": "expert",
-   "source_weight": 1.1,
-   "published": "2026-11-28T06:28:23Z",
-   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-   "id": 79
-  },
-  {
-   "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-11-28T06:24:35Z",
-   "summary": "US federal regulators closed down Indiana-based United Fidelity Bank on Friday after finding the lender was likely unable to pay its obligations, the country’s largest bank failure in two years.",
-   "id": 80
-  },
-  {
-   "title": "Why Jensen Huang’s daily therapy sets a healthy example",
-   "url": "https://www.ft.com/content/cc26cc08-6d49-4e33-933c-6ccd5e8064e4?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-11-28T05:00:32Z",
-   "summary": "Seeking to alleviate mental health problems is one more global challenge tech innovators could take on",
-   "id": 81
-  },
-  {
-   "title": "The mathematicians living through an AI revolution",
-   "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-11-28T05:00:32Z",
-   "summary": "Startling digitally assisted discoveries have raised questions about the future of human experts in the field",
-   "id": 82
-  },
-  {
-   "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-11-28T05:00:30Z",
-   "summary": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the banks and governments that hold and transmit it. This is because of recent, startling mathematical advances made by AI models, which are still being understood. Continue reading...",
-   "id": 83
-  },
-  {
-   "title": "AI agents are coming for big business",
-   "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-11-28T05:00:14Z",
-   "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
-   "id": 84
+   "id": 107
   }
  ]
 }
