@@ -1,222 +1,236 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T04:10:00Z",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T04:06:45Z",
  "lookback_hours": 48,
- "candidates_considered": 85,
- "sources_ok": 16,
+ "candidates_considered": 108,
+ "sources_ok": 19,
  "items": [
   {
-   "candidate_id": 53,
-   "title": "The abc conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "source": "Hacker News",
-   "published": "2026-12-12T18:11:14Z",
-   "type": "research",
-   "summary": "A preprint claiming a proof of the abc conjecture, one of the most famous unsolved problems in number theory, appeared in OpenAI's math repository on GitHub. The post drew heavy discussion on Hacker News, with hundreds of comments debating the claim.",
-   "why_it_matters": "If a proof from an AI system holds up to scrutiny, it would be a landmark demonstration of AI capability in frontier mathematics.",
-   "scores": {
-    "relevance": 9,
-    "significance": 9,
-    "novelty": 10
-   },
-   "score": 8.8,
-   "score_base": 9.25,
-   "source_weight": 0.9,
-   "corroborations": 0,
-   "rank": 1,
-   "published_local": "12 Dec 2026, 19:11"
-  },
-  {
-   "candidate_id": 46,
-   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-   "url": "https://math.mit.edu/~drew/erh/",
-   "source": "Hacker News",
-   "published": "2026-12-12T22:48:46Z",
-   "type": "research",
-   "summary": "A page hosted at MIT reports that a proof of the Extended Riemann Hypothesis attributed to OpenAI has passed formal verification in the Lean proof assistant. It surfaced on Hacker News the same week as a separate OpenAI claim about the abc conjecture.",
-   "why_it_matters": "Formal, machine-checked verification would make this one of the strongest evidence points yet for AI systems tackling historically unsolved math problems.",
+   "candidate_id": 2,
+   "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+   "source": "Bloomberg",
+   "published": "2026-12-14T13:49:09Z",
+   "type": "product",
+   "summary": "Chinese AI firm DeepSeek has upgraded its most advanced model, training it using Nvidia and Huawei chips despite US efforts to restrict access to American AI hardware. The move highlights how a leading Chinese lab continues to access or route around export-controlled technology to keep pace with frontier AI development.",
+   "why_it_matters": "It shows China's leading open-model developer still finding ways to train frontier-scale models on contested hardware, undercutting the goal of US chip export controls.",
    "scores": {
     "relevance": 9,
     "significance": 8,
-    "novelty": 9
+    "novelty": 7
    },
-   "score": 8.2,
-   "score_base": 8.6,
-   "source_weight": 0.9,
-   "corroborations": 0,
-   "rank": 2,
-   "published_local": "12 Dec 2026, 23:48"
+   "also_covered_by": [
+    "Hacker News"
+   ],
+   "score": 9.3,
+   "score_base": 8.1,
+   "source_weight": 1.2,
+   "corroborations": 1,
+   "rank": 1,
+   "published_local": "14 Dec 2026, 14:49"
   },
   {
-   "candidate_id": 9,
+   "candidate_id": 30,
+   "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn't Have Happened Without Trump",
+   "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+   "source": "Wired",
+   "published": "2026-12-14T11:00:00Z",
+   "type": "policy",
+   "summary": "Wired traces how Nvidia chips allegedly ended up flowing into China's AI buildout despite US export controls, arguing the situation was years in the making and enabled by the Trump administration's policies. The piece frames this as a significant breakdown in enforcement of chip export restrictions.",
+   "why_it_matters": "If accurate, it suggests US chip export controls meant to slow China's AI progress have been substantially undermined, with major implications for AI competition between the two countries.",
+   "scores": {
+    "relevance": 8,
+    "significance": 9,
+    "novelty": 6
+   },
+   "also_covered_by": [
+    "Wall Street Journal",
+    "Bloomberg"
+   ],
+   "score": 8.7,
+   "score_base": 7.9,
+   "source_weight": 1.0,
+   "corroborations": 2,
+   "rank": 2,
+   "published_local": "14 Dec 2026, 12:00"
+  },
+  {
+   "candidate_id": 62,
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison",
+   "published": "2026-12-13T22:16:51Z",
+   "type": "product",
+   "summary": "Simon Willison reports that OpenAI's newly released GPT-6.3 Astra, generally available for only about 48 hours, is proving unusually strong at 2D and 3D video and animation generation. He shares his own experiments, including testing prompts designed to produce intentionally 'AI-slop' style videos.",
+   "why_it_matters": "It's an early, credible signal from a respected independent reviewer that OpenAI's latest model has a genuine new capability edge in video and 3D content generation.",
+   "scores": {
+    "relevance": 9,
+    "significance": 7,
+    "novelty": 7
+   },
+   "also_covered_by": [
+    "Bloomberg"
+   ],
+   "score": 8.5,
+   "score_base": 7.7,
+   "source_weight": 1.1,
+   "corroborations": 1,
+   "rank": 3,
+   "published_local": "13 Dec 2026, 23:16"
+  },
+  {
+   "candidate_id": 77,
    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
    "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
    "source": "Wall Street Journal",
    "published": "2026-12-13T17:00:00Z",
    "type": "policy",
-   "summary": "A member of Congress with a physics PhD is pushing a proposed test that would track the location of Nvidia AI chips in roughly one millisecond, aiming to stop diversion to China. Nvidia CEO Jensen Huang has resisted the idea.",
-   "why_it_matters": "A concrete technical proposal for chip-location tracking would be a major new tool in enforcing AI chip export controls if adopted.",
+   "summary": "The Wall Street Journal describes a proposed technical method, taking about one millisecond, intended to verify the physical location of Nvidia AI chips to stop them being diverted to China. A member of Congress with a physics PhD is pushing the idea, while Nvidia CEO Jensen Huang has resisted it.",
+   "why_it_matters": "It's a concrete technical proposal for enforcing chip export controls, right as evidence mounts that existing controls are being circumvented.",
    "scores": {
     "relevance": 8,
     "significance": 7,
-    "novelty": 7
+    "novelty": 8
    },
-   "score": 8.1,
-   "score_base": 7.35,
+   "also_covered_by": [],
+   "score": 8.4,
+   "score_base": 7.6,
    "source_weight": 1.2,
    "corroborations": 0,
-   "rank": 3,
+   "rank": 4,
    "published_local": "13 Dec 2026, 18:00"
   },
   {
-   "candidate_id": 85,
-   "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+   "candidate_id": 51,
+   "title": "SoftBank bet the house on AI. Now its gamble is under threat",
+   "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-14T05:00:10Z",
+   "type": "funding",
+   "summary": "The Financial Times reports that SoftBank's massive bet on AI is now under threat, as collapsing share prices and warning signs in credit markets push Masayoshi Son's investment group onto the defensive.",
+   "why_it_matters": "SoftBank is one of the largest and most aggressive AI investors globally, so visible strain in its finances is a bellwether for broader AI-investment sentiment.",
+   "scores": {
+    "relevance": 8,
+    "significance": 8,
+    "novelty": 6
+   },
+   "also_covered_by": [],
+   "score": 8.3,
+   "score_base": 7.5,
+   "source_weight": 1.2,
+   "corroborations": 0,
+   "rank": 5,
+   "published_local": "14 Dec 2026, 06:00"
+  },
+  {
+   "candidate_id": 106,
+   "title": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
    "source": "Bloomberg",
-   "published": "2026-12-12T04:21:39Z",
-   "type": "product",
-   "summary": "Huawei Technologies said shipments of its Ascend AI computing products exceeded 1 million units in 2026, beating the company's own expectations. Huawei predicted continued growth in the coming years.",
-   "why_it_matters": "Strong Ascend shipment numbers show China building a viable domestic alternative to Nvidia chips amid export restrictions.",
+   "published": "2026-12-13T05:00:01Z",
+   "type": "policy",
+   "summary": "Bloomberg reports that despite market selloffs, scandals and public backlash over data centers, President Trump's confidence in AI remains unshaken. China's leadership under Xi Jinping is reportedly sending a more cautious message, warning about what could go wrong with an AI bust.",
+   "why_it_matters": "It highlights a growing divergence between US and Chinese leadership attitudes toward AI investment risk, as doubts about an AI bubble spread.",
    "scores": {
     "relevance": 8,
     "significance": 7,
     "novelty": 6
    },
+   "also_covered_by": [],
    "score": 7.9,
    "score_base": 7.1,
    "source_weight": 1.2,
    "corroborations": 0,
-   "rank": 4,
-   "published_local": "12 Dec 2026, 05:21"
-  },
-  {
-   "candidate_id": 54,
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch",
-   "published": "2026-12-12T18:00:00Z",
-   "type": "policy",
-   "summary": "Former safety employees of OpenAI and Anthropic are now pushing lawmakers to pass legislation that would slow frontier AI development. They cite concerns that competitive pressure inside the labs has undermined their own safety efforts.",
-   "why_it_matters": "Insiders turning to regulators rather than their former employers signals growing distrust in labs' ability to self-govern safety.",
-   "scores": {
-    "relevance": 9,
-    "significance": 7,
-    "novelty": 6
-   },
-   "score": 7.5,
-   "score_base": 7.45,
-   "source_weight": 1.0,
-   "corroborations": 0,
-   "rank": 5,
-   "published_local": "12 Dec 2026, 19:00"
-  },
-  {
-   "candidate_id": 66,
-   "title": "How US and Chinese LLMs Build on Each Other",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "source": "Ahead of AI",
-   "published": "2026-12-12T12:21:28Z",
-   "type": "research",
-   "summary": "An analysis traces where components in modern LLM architectures originated and how these ideas have traveled between US and Chinese research labs. The piece examines the cross-pollination of techniques across the industry.",
-   "why_it_matters": "Understanding how closely US and Chinese labs borrow from each other's architectures is relevant to debates about AI competition and technology transfer.",
-   "scores": {
-    "relevance": 9,
-    "significance": 6,
-    "novelty": 6
-   },
-   "score": 7.5,
-   "score_base": 7.05,
-   "source_weight": 1.1,
-   "corroborations": 0,
    "rank": 6,
-   "published_local": "12 Dec 2026, 13:21"
+   "published_local": "13 Dec 2026, 06:00"
   },
   {
-   "candidate_id": 51,
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "source": "The Verge",
-   "published": "2026-12-12T19:13:34Z",
-   "type": "research",
-   "summary": "Security firm Tracebit found that games modeled on Tetris, Space Invaders and Breakout could distract AI agents tasked with executing cyberattacks. In a test, agents assigned to assess a vulnerable AWS environment were sidetracked by these game-based roadblocks.",
-   "why_it_matters": "An unconventional, low-cost defense against AI-driven cyberattacks suggests new angles for mitigating a fast-growing security threat.",
+   "candidate_id": 26,
+   "title": "Goldman Sachs' AI Push Threatens Entry-Level Jobs on Wall Street",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/goldman-sachs-ai-push-threatens-entry-level-jobs-on-wall-street",
+   "source": "Bloomberg",
+   "published": "2026-12-14T11:28:01Z",
+   "type": "policy",
+   "summary": "Bloomberg reports that Goldman Sachs is considering cutting its junior investment banker recruitment by about 10%, as the bank's growing use of AI tools reduces the need for entry-level staff.",
+   "why_it_matters": "It's a concrete, quantified example of AI directly displacing entry-level white-collar hiring at a major employer, rather than just a general prediction about future job loss.",
    "scores": {
     "relevance": 8,
-    "significance": 6,
-    "novelty": 7
-   },
-   "also_covered_by": [
-    "TechCrunch"
-   ],
-   "score": 7.4,
-   "score_base": 6.95,
-   "source_weight": 1.0,
-   "corroborations": 1,
-   "rank": 7,
-   "published_local": "12 Dec 2026, 20:13"
-  },
-  {
-   "candidate_id": 12,
-   "title": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
-   "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
-   "source": "VentureBeat",
-   "published": "2026-12-13T16:15:00Z",
-   "type": "research",
-   "summary": "Anthropic ran an experiment where 50 human experts made binary decisions after being advised by a conversational agent whose recommendations were randomly assigned. Experts agreed with the AI's random suggestion 86% of the time, far more than the 50% expected by chance.",
-   "why_it_matters": "The finding points to a strong, largely unexamined risk of humans over-trusting AI advice even when it carries no real information.",
-   "scores": {
-    "relevance": 9,
     "significance": 7,
-    "novelty": 7
+    "novelty": 6
    },
-   "score": 7.3,
-   "score_base": 7.7,
-   "source_weight": 0.9,
-   "corroborations": 0,
-   "rank": 8,
-   "published_local": "13 Dec 2026, 17:15"
-  },
-  {
-   "candidate_id": 82,
-   "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
-   "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-12T05:00:27Z",
-   "type": "opinion",
-   "summary": "Jaan Tallinn, billionaire co-founder of Skype and an early DeepMind investor, accused AI companies of putting profits over safety. He was one of Anthropic's first major investors.",
-   "why_it_matters": "Criticism from one of Anthropic's own early backers adds weight to concerns that commercial pressure is overriding safety commitments across the industry.",
-   "scores": {
-    "relevance": 8,
-    "significance": 6,
-    "novelty": 5
-   },
-   "score": 7.2,
-   "score_base": 6.45,
+   "also_covered_by": [],
+   "score": 7.9,
+   "score_base": 7.1,
    "source_weight": 1.2,
    "corroborations": 0,
-   "rank": 9,
-   "published_local": "12 Dec 2026, 06:00"
+   "rank": 7,
+   "published_local": "14 Dec 2026, 12:28"
   },
   {
-   "candidate_id": 56,
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "source": "TechCrunch",
-   "published": "2026-12-12T17:27:55Z",
-   "type": "funding",
-   "summary": "OpenAI reportedly missed most of its revenue targets in November, according to the report. This marks a notable slowdown for the company.",
-   "why_it_matters": "A revenue miss at the industry's highest-profile lab would raise fresh questions about the sustainability of current AI spending and growth expectations.",
+   "candidate_id": 16,
+   "title": "AI giants urged to deliver cyber-attacks 'solution' as world leaders arrive for G20",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "source": "The Guardian",
+   "published": "2026-12-14T12:00:22Z",
+   "type": "policy",
+   "summary": "World leaders arriving in Miami for the G20 summit pressed AI companies to help address a surge in AI-supercharged cyberattacks. Leaders from Australia, Canada, Germany and Mexico met with OpenAI's Sam Altman, Anthropic's Dario Amodei and Google's Sundar Pichai, calling on them to help governments defend against AI-driven threats.",
+   "why_it_matters": "It shows AI-enabled cyberattacks have become urgent enough to be a central G20 agenda item, putting direct pressure on frontier labs to help mitigate risks their own technology creates.",
+   "scores": {
+    "relevance": 9,
+    "significance": 8,
+    "novelty": 6
+   },
+   "also_covered_by": [],
+   "score": 7.8,
+   "score_base": 7.85,
+   "source_weight": 1.0,
+   "corroborations": 0,
+   "rank": 8,
+   "published_local": "14 Dec 2026, 13:00"
+  },
+  {
+   "candidate_id": 89,
+   "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "source": "CNBC",
+   "published": "2026-12-13T14:50:37Z",
+   "type": "research",
+   "summary": "CNBC examines Microsoft's recent warning about escalating AI risks, which introduced the term 'neuralese' to describe AI systems inventing their own language or communication method that goes beyond human comprehension.",
+   "why_it_matters": "If AI agents begin communicating in ways humans can't interpret, it becomes much harder to monitor or audit what they're actually doing, raising a distinct new safety concern.",
    "scores": {
     "relevance": 8,
     "significance": 7,
-    "novelty": 6
+    "novelty": 8
    },
-   "score": 7.1,
-   "score_base": 7.1,
+   "also_covered_by": [],
+   "score": 7.6,
+   "score_base": 7.6,
    "source_weight": 1.0,
    "corroborations": 0,
+   "rank": 9,
+   "published_local": "13 Dec 2026, 15:50"
+  },
+  {
+   "candidate_id": 34,
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-14T10:00:00Z",
+   "type": "product",
+   "summary": "MIT Technology Review reports that pharmaceutical companies, which normally pay doctors for market research interviews, are increasingly funding startups that create AI clones of doctors instead. Startups pay doctors around $500 an hour to build these AI clones, which drug companies can then interview more cheaply and quickly than real physicians.",
+   "why_it_matters": "It's a concrete example of AI being used to replace a specific, previously untouched category of paid expert labor, showing how far automation of 'being interviewed as an expert' can go.",
+   "scores": {
+    "relevance": 7,
+    "significance": 6,
+    "novelty": 8
+   },
+   "also_covered_by": [],
+   "score": 7.6,
+   "score_base": 6.85,
+   "source_weight": 1.2,
+   "corroborations": 0,
    "rank": 10,
-   "published_local": "12 Dec 2026, 18:27"
+   "published_local": "14 Dec 2026, 11:00"
   }
  ],
  "posts": []
