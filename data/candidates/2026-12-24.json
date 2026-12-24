@@ -1,24 +1,24 @@
 {
  "date": "2026-12-24",
- "fetched_at": "2026-12-24T10:16:04Z",
+ "fetched_at": "2026-12-24T18:42:40Z",
  "lookback_hours": 48,
  "sources_total": 36,
  "sources_ok": 35,
- "sources_reached_now": 34,
+ "sources_reached_now": 35,
  "source_report": [
   {
    "name": "OpenAI",
    "ok": true,
    "fetched": 1492,
-   "kept": 4,
+   "kept": 3,
    "error": ""
   },
   {
    "name": "Google DeepMind",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 100,
    "kept": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": ""
   },
   {
    "name": "Google AI",
@@ -31,7 +31,7 @@
    "name": "Google Research",
    "ok": true,
    "fetched": 100,
-   "kept": 2,
+   "kept": 1,
    "error": ""
   },
   {
@@ -66,7 +66,7 @@
    "name": "AWS Machine Learning",
    "ok": true,
    "fetched": 20,
-   "kept": 11,
+   "kept": 10,
    "error": ""
   },
   {
@@ -80,21 +80,21 @@
    "name": "The Verge",
    "ok": true,
    "fetched": 10,
-   "kept": 10,
+   "kept": 9,
    "error": ""
   },
   {
    "name": "TechCrunch",
    "ok": true,
    "fetched": 20,
-   "kept": 10,
+   "kept": 8,
    "error": ""
   },
   {
    "name": "Ars Technica",
    "ok": true,
    "fetched": 20,
-   "kept": 4,
+   "kept": 3,
    "error": ""
   },
   {
@@ -115,14 +115,14 @@
    "name": "The Guardian",
    "ok": true,
    "fetched": 20,
-   "kept": 20,
+   "kept": 15,
    "error": ""
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "fetched": 15,
-   "kept": 14,
+   "fetched": 12,
+   "kept": 10,
    "error": ""
   },
   {
@@ -171,42 +171,42 @@
    "name": "MIT News",
    "ok": true,
    "fetched": 50,
-   "kept": 2,
+   "kept": 3,
    "error": ""
   },
   {
    "name": "Wall Street Journal",
    "ok": true,
    "fetched": 40,
-   "kept": 28,
+   "kept": 27,
    "error": ""
   },
   {
    "name": "Bloomberg",
    "ok": true,
-   "fetched": 20,
-   "kept": 20,
+   "fetched": 17,
+   "kept": 17,
    "error": ""
   },
   {
    "name": "Financial Times",
    "ok": true,
    "fetched": 25,
-   "kept": 15,
+   "kept": 13,
    "error": ""
   },
   {
    "name": "New York Times",
    "ok": true,
-   "fetched": 31,
-   "kept": 11,
+   "fetched": 20,
+   "kept": 12,
    "error": ""
   },
   {
    "name": "CNBC",
    "ok": true,
    "fetched": 30,
-   "kept": 25,
+   "kept": 21,
    "error": ""
   },
   {
@@ -248,7 +248,7 @@
    "name": "Samsung Newsroom",
    "ok": true,
    "fetched": 50,
-   "kept": 5,
+   "kept": 2,
    "error": ""
   },
   {
@@ -261,14 +261,234 @@
  ],
  "candidates": [
   {
-   "title": "Have You Found These Features in Your Phone’s Web Browser?",
-   "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html",
+   "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+   "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
    "source": "New York Times",
    "source_type": "media",
    "source_weight": 1.1,
-   "published": "2026-12-24T10:02:21Z",
-   "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+   "published": "2026-12-24T18:30:55Z",
+   "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
    "id": 1
+  },
+  {
+   "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+   "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+   "source": "New York Times",
+   "source_type": "media",
+   "source_weight": 1.1,
+   "published": "2026-12-24T17:40:31Z",
+   "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+   "id": 2
+  },
+  {
+   "title": "How 2026 Became the Year of AI Discomfort",
+   "url": "https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T17:26:00Z",
+   "summary": "Watch WSJ’s Bob McMillan sit down with reporter Angel Au-Yeung and deputy tech editor Sam Schechner to unpack the year’s biggest tech moments.",
+   "id": 3
+  },
+  {
+   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+   "source": "The Guardian",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T17:00:28Z",
+   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerable people were increasingly turning to chatbots, often because professional help was scarce, while others put themselves at risk by building relationships with the programs instead of people.…",
+   "id": 4
+  },
+  {
+   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "source": "CNBC",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T16:44:04Z",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "id": 5
+  },
+  {
+   "title": "MIT at COP31: Progress beyond the negotiating table",
+   "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+   "source": "MIT News",
+   "source_type": "research",
+   "source_weight": 1.0,
+   "published": "2026-12-24T16:40:00Z",
+   "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+   "id": 6
+  },
+  {
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T16:34:28Z",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "id": 7
+  },
+  {
+   "title": "AI Trade Faces Test on Returns Says Troy Gayeski",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T16:19:29Z",
+   "summary": "Troy Gayeski, chief market strategist at Future Standard, said that he's already looking ahead to 2028 to see how 'sustainable and durable' the capex spending on AI proves to be and if there will be good returns for the US economy. Gayeski said that diversification has become even more important as AI investment takes up more of the market given the historic risk of a boom-bust cycle. (Source: Bloomberg)",
+   "id": 8
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T16:13:17Z",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "id": 9
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "source": "CNBC",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T16:11:59Z",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "id": 10
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T16:01:28Z",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "id": 11
+  },
+  {
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-24T15:58:26Z",
+   "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16:…",
+   "id": 12
+  },
+  {
+   "title": "Fears Have Eased Expectations on AI Trade, Says Jeanne Sun",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/fears-have-eased-expectations-on-ai-trade-jeanne-sun-video",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T15:47:31Z",
+   "summary": "Jeanne Sun, head of portfolio advisory at Citi Wealth , said that fears around AI and subsequent pullback in stocks have 'overshot' fears of deceleration and have eased expectations on the AI trade. Sun said that its important investors keep sectors in mind that benefit from AI, such as cybersecurity. (Source: Bloomberg)",
+   "id": 13
+  },
+  {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-24T15:42:51Z",
+   "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 228 # Comments: 99",
+   "id": 14
+  },
+  {
+   "title": "How China Runs an Alleged Intelligence Asset Like Alice Huang",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/how-china-runs-an-alleged-intelligence-asset-like-alice-huang",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T15:00:05Z",
+   "summary": "David Gura and Bloomberg’s Drake Bennett and Jordan Robertson break down what we know about China’s targeting of Jensen Huang. (Source: Bloomberg)",
+   "id": 15
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T15:00:00Z",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "id": 16
+  },
+  {
+   "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T14:20:34Z",
+   "summary": "US stocks finished higher Thursday ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that helped the S&P 500 Index deliver its first back-to-back weekly gains since early September.",
+   "id": 17
+  },
+  {
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "source": "CNBC",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T13:43:10Z",
+   "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+   "id": 18
+  },
+  {
+   "title": "This Coming Year in AI, Cash Will Be King",
+   "url": "https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T13:37:00Z",
+   "summary": "Plus, more trends shaping enterprise tech in 2027",
+   "id": 19
+  },
+  {
+   "title": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T13:31:08Z",
+   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+   "id": 20
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T13:08:03Z",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "id": 21
+  },
+  {
+   "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T12:47:51Z",
+   "summary": "Meta Platforms Inc. was ordered to halt sales of its smart glasses in the Netherlands after a Dutch court ruled that their discreet design made it too easy to film people unnoticed, violating their right to privacy.",
+   "id": 22
+  },
+  {
+   "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T12:43:00Z",
+   "summary": "Plus: Bodyguard sues American Express CEO, claims he made racist remarks, and China chip body urges ‘forceful’ response to U.S. bill.",
+   "id": 23
   },
   {
    "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
@@ -276,9 +496,109 @@
    "source": "New York Times",
    "source_type": "media",
    "source_weight": 1.1,
-   "published": "2026-12-24T10:01:13Z",
+   "published": "2026-12-24T12:27:24Z",
    "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-   "id": 2
+   "id": 24
+  },
+  {
+   "title": "Google Bets on AI Chips With Search Revenue Under Pressure",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T12:02:01Z",
+   "summary": "The Alphabet company is looking for sales growth while AI threatens its advertising business",
+   "id": 25
+  },
+  {
+   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "source": "The Guardian",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T12:00:22Z",
+   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water. Continue reading...",
+   "id": 26
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-24T11:33:09Z",
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 850 # Comments: 502",
+   "id": 27
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-24T11:23:22Z",
+   "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 368 # Comments: 850",
+   "id": 28
+  },
+  {
+   "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+   "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-24T11:19:00Z",
+   "summary": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S.",
+   "id": 29
+  },
+  {
+   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+   "source": "Wired",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T11:00:00Z",
+   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+   "id": 30
+  },
+  {
+   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+   "source": "Wired",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T11:00:00Z",
+   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+   "id": 31
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge",
+   "source_type": "media",
+   "source_weight": 1.0,
+   "published": "2026-12-24T10:50:37Z",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+   "id": 32
+  },
+  {
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-24T10:20:46Z",
+   "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 162 # Comments: 76",
+   "id": 33
+  },
+  {
+   "title": "Have You Found These Features in Your Phone’s Web Browser?",
+   "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+   "source": "New York Times",
+   "source_type": "media",
+   "source_weight": 1.1,
+   "published": "2026-12-24T10:02:22Z",
+   "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+   "id": 34
   },
   {
    "title": "AI is giving people an extreme case of future shock",
@@ -288,7 +608,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T10:00:00Z",
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-   "id": 3
+   "id": 35
   },
   {
    "title": "How Pablo Torre Transformed Sports Media",
@@ -298,7 +618,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T09:06:32Z",
    "summary": "In the last three years, Pablo Torre's video podcast Pablo Torre Finds Out has done a lot to change the way sports journalism is done. His best-known story, which garnered him a Pulitzer Prize, is a multi-part series looking into financial malfeasance committed by the NBA's Los Angeles Clippers, but what's really unique about his podcast is how fun he makes the process of investigative reporting, turning each scoop into an event. Today's episode — recorded live at City Winery in New York — is a conversation with Pablo about making a new business with investigative journalism at its center.…",
-   "id": 4
+   "id": 36
   },
   {
    "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -308,7 +628,7 @@
    "source_weight": 1.0,
    "published": "2026-12-24T09:00:03Z",
    "summary": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief, Katharine Viner, speaks to Nosheen Iqbal about what it's like to navigate these morally and legally complex stories, and why she remains hopeful about the future Continue reading...",
-   "id": 5
+   "id": 37
   },
   {
    "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
@@ -318,7 +638,7 @@
    "source_weight": 1.0,
    "published": "2026-12-24T08:09:05Z",
    "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-   "id": 6
+   "id": 38
   },
   {
    "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
@@ -328,7 +648,7 @@
    "source_weight": 0.8,
    "published": "2026-12-24T08:00:00Z",
    "summary": "Samsung Electronics is expanding its K-content offerings in this holiday season. Samsung TV Plus, its free ad-supported streaming TV service, will exclusively stream Seoul Ballet Theatre’s “The Nutcracker” and the Korean percussion comedy “NANTA” in 30 countries. The two productions add Korean performing arts to the service’s lineup of dramas, variety shows, and K-pop performances. […]",
-   "id": 7
+   "id": 39
   },
   {
    "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
@@ -338,7 +658,7 @@
    "source_weight": 1.0,
    "published": "2026-12-24T07:00:54Z",
    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...",
-   "id": 8
+   "id": 40
   },
   {
    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -348,7 +668,7 @@
    "source_weight": 1.0,
    "published": "2026-12-24T06:41:17Z",
    "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "id": 9
+   "id": 41
   },
   {
    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -357,8 +677,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-12-24T06:01:58Z",
-   "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 318 # Comments: 128",
-   "id": 10
+   "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 635 # Comments: 297",
+   "id": 42
   },
   {
    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
@@ -368,7 +688,7 @@
    "source_weight": 1.0,
    "published": "2026-12-24T06:00:02Z",
    "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-   "id": 11
+   "id": 43
   },
   {
    "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
@@ -378,7 +698,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T05:24:28Z",
    "summary": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
-   "id": 12
+   "id": 44
   },
   {
    "title": "Year in a word: Lower-value human capital",
@@ -388,7 +708,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T05:00:17Z",
    "summary": "That’s the robots coming for our jobs",
-   "id": 13
+   "id": 45
   },
   {
    "title": "Season’s Greetings! With an Assist From A.I.",
@@ -398,7 +718,7 @@
    "source_weight": 1.1,
    "published": "2026-12-24T04:48:44Z",
    "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
-   "id": 14
+   "id": 46
   },
   {
    "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
@@ -408,7 +728,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T04:43:27Z",
    "summary": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
-   "id": 15
+   "id": 47
   },
   {
    "title": "US-China Trade Truce Faces Chip Export Control Pushback",
@@ -418,7 +738,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T04:00:03Z",
    "summary": "A proposed six-month extension of the US-China trade truce faces a potential collision with tougher US chip export controls. Former WTO judge and Georgetown University Law Center Professor Jennifer Hillman and Rhodium Group Senior Analyst Ben Reynolds examine the implications for China, US allies and chip equipment maker ASML with Yvonne Man on Insight. (Source: Bloomberg)",
-   "id": 16
+   "id": 48
   },
   {
    "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
@@ -428,7 +748,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T03:12:34Z",
    "summary": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
-   "id": 17
+   "id": 49
   },
   {
    "title": "How the Guardian reported 2026 – podcast",
@@ -438,7 +758,7 @@
    "source_weight": 1.0,
    "published": "2026-12-24T03:00:49Z",
    "summary": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it “I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner . “There are some green shoots all over the place that can show us a new path.” The Guardian’s editor-in-chief talks to Nosheen Iqbal about a year of tumultuous news and agenda-setting Guardian investigations, and explains why she is still hopeful about the future. Continue reading...",
-   "id": 18
+   "id": 50
   },
   {
    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
@@ -448,7 +768,7 @@
    "source_weight": 0.9,
    "published": "2026-12-24T01:38:28Z",
    "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is…",
-   "id": 19
+   "id": 51
   },
   {
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -458,7 +778,7 @@
    "source_weight": 0.8,
    "published": "2026-12-24T01:38:04Z",
    "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
-   "id": 20
+   "id": 52
   },
   {
    "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
@@ -468,7 +788,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T01:26:00Z",
    "summary": "The world’s second-largest memory-chip maker will put $10 billion into an artificial intelligence and semiconductor fund next year, the latest sign of the chip maker’s confidence in the sector behind its record profits.",
-   "id": 21
+   "id": 53
   },
   {
    "title": "China Extends US Trade Truce, Delaying Showdown Over Chips",
@@ -478,7 +798,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T01:02:45Z",
    "summary": "China agreed to extend a trade truce with the US, steadying ties for now even as its stern warnings over chip controls leave open the risk of a renewed showdown.",
-   "id": 22
+   "id": 54
   },
   {
    "title": "China’s robot takeover",
@@ -488,7 +808,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T01:00:07Z",
    "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
-   "id": 23
+   "id": 55
   },
   {
    "title": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
@@ -498,7 +818,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T01:00:00Z",
    "summary": "Tech outages have driven office workers to print out valuable documents. Xerox, HP and Kodak shares are rising.",
-   "id": 24
+   "id": 56
   },
   {
    "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
@@ -508,17 +828,7 @@
    "source_weight": 1.2,
    "published": "2026-12-24T01:00:00Z",
    "summary": "The tech giant’s close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in “Artificial.”",
-   "id": 25
-  },
-  {
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-24T00:40:47Z",
-   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
-   "id": 26
+   "id": 57
   },
   {
    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
@@ -528,7 +838,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T23:58:09Z",
    "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-   "id": 27
+   "id": 58
   },
   {
    "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -538,7 +848,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T23:55:15Z",
    "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects ,…",
-   "id": 28
+   "id": 59
   },
   {
    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
@@ -548,7 +858,7 @@
    "source_weight": 0.8,
    "published": "2026-12-23T23:54:25Z",
    "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-   "id": 29
+   "id": 60
   },
   {
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
@@ -558,7 +868,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T23:53:32Z",
    "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 466 # Comments: 233",
-   "id": 30
+   "id": 61
   },
   {
    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
@@ -567,8 +877,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-12-23T23:51:07Z",
-   "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 348 # Comments: 119",
-   "id": 31
+   "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 483 # Comments: 175",
+   "id": 62
   },
   {
    "title": "What is Yotpo and what was accessed? - video",
@@ -578,7 +888,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T23:40:59Z",
    "summary": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Matilda Boseley explains, based on original reporting by Luca Ittimani and Stephanie Convery Continue reading...",
-   "id": 32
+   "id": 63
   },
   {
    "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
@@ -588,7 +898,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T23:34:05Z",
    "summary": "The Stepford wife deep within me, the one who controls sorrow by controlling everything, will be administered whatever she needs to sit down and exhale, and I am so looking forward to it My stepchildren call it the Christmas I turned into a Stepford wife. It was the year that circumstance had brought three large family Christmas events to our house, and despite – or maybe because of – my insane hours as a morning TV host (a 2.30am alarm, a five-day week), I had decided that everything was going to be absolutely perfect. Virginia Trioli is a journalist, broadcaster and author Continue…",
-   "id": 33
+   "id": 64
   },
   {
    "title": "Cable One Delisted From NYSE Due to Low Share Price",
@@ -598,7 +908,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T23:26:36Z",
    "summary": "Cable One Inc. said it has been suspended from the New York Stock Exchange for failing to maintain a minimum market value of $15 million over 30 consecutive trading days.",
-   "id": 34
+   "id": 65
   },
   {
    "title": "No human in the loop",
@@ -608,7 +918,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T23:13:56Z",
    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
-   "id": 35
+   "id": 66
   },
   {
    "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
@@ -618,7 +928,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T23:02:00Z",
    "summary": "Autonomous systems are writing code and managing operations with humans struggling to maintain oversight of their work, according to independent researchers.",
-   "id": 36
+   "id": 67
   },
   {
    "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
@@ -628,7 +938,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T22:57:34Z",
    "summary": "SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors, as the South Korean chipmaker seeks to capitalize on the industry’s long-term growth.",
-   "id": 37
+   "id": 68
   },
   {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -638,7 +948,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T22:19:38Z",
    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "id": 38
+   "id": 69
   },
   {
    "title": "Hello Kitty Maker Bets Big on Movies and Games",
@@ -648,7 +958,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T22:16:33Z",
    "summary": "After reviving Sanrio by capitalizing on its quirky cast of characters, CEO Tomokuni Tsuji, grandson of the founder, tells Bloomberg he is looking to the US for growth and pushing into riskier ventures. (Source: Bloomberg)",
-   "id": 39
+   "id": 70
   },
   {
    "title": "Opinion | Our Ignorable AI Mandarins",
@@ -658,7 +968,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T22:16:00Z",
    "summary": "Their confusion and naiveté remind one of the worst 20th-century intellectuals.",
-   "id": 40
+   "id": 71
   },
   {
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -668,7 +978,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T22:12:49Z",
    "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-   "id": 41
+   "id": 72
   },
   {
    "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
@@ -678,7 +988,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T22:11:46Z",
    "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
-   "id": 42
+   "id": 73
   },
   {
    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -688,7 +998,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T21:55:01Z",
    "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-   "id": 43
+   "id": 74
   },
   {
    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
@@ -698,7 +1008,7 @@
    "source_weight": 0.8,
    "published": "2026-12-23T21:52:19Z",
    "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-   "id": 44
+   "id": 75
   },
   {
    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -708,17 +1018,17 @@
    "source_weight": 1.0,
    "published": "2026-12-23T21:37:12Z",
    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "id": 45
+   "id": 76
   },
   {
-   "title": "‘Grand Theft Auto VI’ Review: A World of Choices Worth the Wait",
+   "title": "‘Grand Theft Auto VI’ Review: A World Worth the Wait",
    "url": "https://www.wsj.com/arts-culture/television/grand-theft-auto-vi-review-a-world-of-choices-worth-the-wait-airdigital-e38a779d?mod=rss_Technology",
    "source": "Wall Street Journal",
    "source_type": "media",
    "source_weight": 1.2,
    "published": "2026-12-23T21:30:00Z",
    "summary": "More than a decade in the making, the latest entry in Rockstar’s hit videogame franchise will make history for both its immersive qualities and its cultural ubiquity.",
-   "id": 46
+   "id": 77
   },
   {
    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
@@ -728,7 +1038,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T21:18:15Z",
    "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 213 # Comments: 115",
-   "id": 47
+   "id": 78
   },
   {
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -738,7 +1048,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T21:02:02Z",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-   "id": 48
+   "id": 79
   },
   {
    "title": "Daymond John & Kerim Kfuri on Supply Chain Management",
@@ -748,7 +1058,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T20:57:59Z",
    "summary": "Bloomberg’s Romaine Bostick sat down with Daymond John, the Founder and CEO of Fubu, and Kerim Kfuri, the Founder & CEO of The Atlas Network to discuss how businesses are navigating supply chain disruptions, and the outlook for the consumer heading into 2027. (Source: Bloomberg)",
-   "id": 49
+   "id": 80
   },
   {
    "title": "Paged Out Issue #10 [pdf]",
@@ -758,7 +1068,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T20:57:30Z",
    "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 234 # Comments: 17",
-   "id": 50
+   "id": 81
   },
   {
    "title": "Ask HN: Books where one page holds what took you years to learn?",
@@ -768,7 +1078,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T20:49:18Z",
    "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it. Comments URL: https://news.ycombinator.com/item?id=51028704 Points: 164 # Comments: 177",
-   "id": 51
+   "id": 82
   },
   {
    "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
@@ -778,7 +1088,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T20:11:55Z",
    "summary": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
-   "id": 52
+   "id": 83
   },
   {
    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
@@ -788,7 +1098,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T20:02:11Z",
    "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 180 # Comments: 44",
-   "id": 53
+   "id": 84
   },
   {
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -798,7 +1108,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T19:56:25Z",
    "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 171 # Comments: 81",
-   "id": 54
+   "id": 85
   },
   {
    "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
@@ -808,7 +1118,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T19:28:30Z",
    "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-   "id": 55
+   "id": 86
   },
   {
    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -818,7 +1128,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T19:26:21Z",
    "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:…",
-   "id": 56
+   "id": 87
   },
   {
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -828,7 +1138,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T18:51:10Z",
    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "id": 57
+   "id": 88
   },
   {
    "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
@@ -838,7 +1148,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T18:40:11Z",
    "summary": "SpaceX acknowledged for the first time that it deliberately throttled its Starlink service in Ukraine late this year, opening the Elon Musk-led company up to further criticism for impeding the country’s ability to defend and fight back against Russian attacks.",
-   "id": 58
+   "id": 89
   },
   {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -848,7 +1158,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T18:30:32Z",
    "summary": "Without good prompts, AI writes too many words too quickly.",
-   "id": 59
+   "id": 90
   },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -858,7 +1168,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T18:12:10Z",
    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "id": 60
+   "id": 91
   },
   {
    "title": "What happened to SkyMall's IP addresses?",
@@ -868,7 +1178,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T17:58:39Z",
    "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 172 # Comments: 52",
-   "id": 61
+   "id": 92
   },
   {
    "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
@@ -878,7 +1188,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T17:56:11Z",
    "summary": "Discover and buy more of Ben’s cartoons here Order your own print of this cartoon from the Guardian Print Shop Ben’s latest book, Drawn to the Chaos, is available to order now Continue reading...",
-   "id": 62
+   "id": 93
   },
   {
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -888,7 +1198,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T17:46:50Z",
    "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 438 # Comments: 198",
-   "id": 63
+   "id": 94
   },
   {
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -898,7 +1208,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T17:22:03Z",
    "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-   "id": 64
+   "id": 95
   },
   {
    "title": "The Chaos of Amazon Is Staring Right at Us",
@@ -908,7 +1218,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T17:20:31Z",
    "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
-   "id": 65
+   "id": 96
   },
   {
    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -918,7 +1228,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T17:14:53Z",
    "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
-   "id": 66
+   "id": 97
   },
   {
    "title": "Shellvetica",
@@ -927,8 +1237,8 @@
    "source_type": "community",
    "source_weight": 0.9,
    "published": "2026-12-23T17:13:48Z",
-   "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1127 # Comments: 152",
-   "id": 67
+   "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1273 # Comments: 162",
+   "id": 98
   },
   {
    "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
@@ -938,7 +1248,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T17:13:29Z",
    "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code. Read more",
-   "id": 68
+   "id": 99
   },
   {
    "title": "6 stats that show how Amazon’s data center investments strengthen the US economy and support communities",
@@ -948,7 +1258,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T17:11:35Z",
    "summary": "From jobs and manufacturing to expanding the local tax base, Amazon’s data center investments are delivering tangible economic benefits to communities across the U.S.",
-   "id": 69
+   "id": 100
   },
   {
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -958,7 +1268,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T17:10:38Z",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-   "id": 70
+   "id": 101
   },
   {
    "title": "See the data behind our investigation of deaths at the border",
@@ -968,7 +1278,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T17:00:00Z",
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-   "id": 71
+   "id": 102
   },
   {
    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -978,7 +1288,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T17:00:00Z",
    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-   "id": 72
+   "id": 103
   },
   {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -988,7 +1298,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T16:43:29Z",
    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-   "id": 73
+   "id": 104
   },
   {
    "title": "This $99 phone has a vibe-codable OS",
@@ -998,17 +1308,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T16:42:13Z",
    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
-   "id": 74
-  },
-  {
-   "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-23T16:40:33Z",
-   "summary": "Brazilian federal police have accused former Economy Minister Paulo Guedes of financial crimes related to an alleged cryptocurrency fraud scheme, according to a person familiar with the situation.",
-   "id": 75
+   "id": 105
   },
   {
    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -1018,7 +1318,17 @@
    "source_weight": 1.0,
    "published": "2026-12-23T16:40:33Z",
    "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-   "id": 76
+   "id": 106
+  },
+  {
+   "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto",
+   "source": "Bloomberg",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-23T16:40:33Z",
+   "summary": "Brazilian federal police have accused former Economy Minister Paulo Guedes of financial crimes related to an alleged cryptocurrency fraud scheme, according to a person familiar with the situation.",
+   "id": 107
   },
   {
    "title": "Beating optimized CUDA with ordinary Rust",
@@ -1028,7 +1338,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T16:29:20Z",
    "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 365 # Comments: 142",
-   "id": 77
+   "id": 108
   },
   {
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -1038,7 +1348,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T16:24:01Z",
    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-   "id": 78
+   "id": 109
   },
   {
    "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
@@ -1048,7 +1358,7 @@
    "source_weight": 0.8,
    "published": "2026-12-23T16:21:50Z",
    "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
-   "id": 79
+   "id": 110
   },
   {
    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -1058,7 +1368,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T16:04:16Z",
    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "id": 80
+   "id": 111
   },
   {
    "title": "US AI regulations, from principles to (a lack of) actions",
@@ -1068,7 +1378,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T16:01:07Z",
    "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "id": 81
+   "id": 112
   },
   {
    "title": "AI Is Killing Jobs, Just Not in the Way We Expected",
@@ -1078,7 +1388,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T15:55:00Z",
    "summary": "Plus, bosses are freaking out about cyberattacks, and a CEO’s untimely death underscores the importance of succession planning",
-   "id": 82
+   "id": 113
   },
   {
    "title": "Friend’s AI pendant is now $999 per month",
@@ -1088,7 +1398,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T15:45:35Z",
    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
-   "id": 83
+   "id": 114
   },
   {
    "title": "Claude is refusing to do a ton of math now",
@@ -1098,7 +1408,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T15:30:08Z",
    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
-   "id": 84
+   "id": 115
   },
   {
    "title": "Transforming raw NMR spectra into precise molecular structures",
@@ -1108,7 +1418,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T15:21:10Z",
    "summary": "General Science",
-   "id": 85
+   "id": 116
   },
   {
    "title": "The new AI hacking tools that are accelerating cyber attacks",
@@ -1118,7 +1428,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T15:15:26Z",
    "summary": "Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids",
-   "id": 86
+   "id": 117
   },
   {
    "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
@@ -1128,17 +1438,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T15:00:00Z",
    "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-   "id": 87
-  },
-  {
-   "title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story.",
-   "url": "https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-23T15:00:00Z",
-   "summary": "It isn’t entirely the data-center boom. Physical limits on silicon and a shift away from standard parts are helping drive up prices on laptops, phones and consoles.",
-   "id": 88
+   "id": 118
   },
   {
    "title": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
@@ -1148,7 +1448,17 @@
    "source_weight": 1.2,
    "published": "2026-12-23T15:00:00Z",
    "summary": "Plus, missing Pixel 11 deliveries are forcing Google and retailers to walk a tightrope between curbing refund fraud and keeping loyal shoppers happy.",
-   "id": 89
+   "id": 119
+  },
+  {
+   "title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story.",
+   "url": "https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "source_type": "media",
+   "source_weight": 1.2,
+   "published": "2026-12-23T15:00:00Z",
+   "summary": "It isn’t entirely the data-center boom. Physical limits on silicon and a shift away from standard parts are helping drive up prices on laptops, phones and consoles.",
+   "id": 120
   },
   {
    "title": "Power On: A Year in Review, Tech Edition",
@@ -1158,7 +1468,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:59:44Z",
    "summary": "On this episode of the Power On podcast, Chris Welch joins Mark Gurman to share his takeaway for tech in 2026 and why it wasn’t a great year for gadget lovers. (Source: Bloomberg)",
-   "id": 90
+   "id": 121
   },
   {
    "title": "Power On: Will the Smart Glass Market Overcome Privacy Concerns?",
@@ -1168,7 +1478,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:51:37Z",
    "summary": "On this episode of the Power On podcast, Chris Welch shares his experience of the Google smart glass with Mark Gurman and Vlad Savov. They also unpack the privacy issues surrounding the smart glass market. (Source: Bloomberg)",
-   "id": 91
+   "id": 122
   },
   {
    "title": "Investors 'Overcapitalizing' AI Sector, Says Richard Bernstein",
@@ -1178,7 +1488,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:49:19Z",
    "summary": "Richard Bernstein, head of macro at Janus Henderson, said that the long term investment story for AI is 'quite poor' because investors are 'overcapitalizing the sector.' Bernstein said he expects that the longer-term returns for AI stocks are going to be disappointing and points to the historical warning signs from the dot-com bubble as indicators. (Source: Bloomberg)",
-   "id": 92
+   "id": 123
   },
   {
    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
@@ -1188,7 +1498,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T14:40:00Z",
    "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
-   "id": 93
+   "id": 124
   },
   {
    "title": "Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
@@ -1198,7 +1508,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:38:27Z",
    "summary": "Will Apple be able to roll out an AI agent before the end of 2027? On this episode of the Power On podcast, Mark Gurman and Vlad Savov discuss Apple’s big plans to roll out its iOS 28 software, centering on agentic Siri AI and what happens if the company doesn’t meet this goal. (Source: Bloomberg)",
-   "id": 94
+   "id": 125
   },
   {
    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
@@ -1208,7 +1518,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T14:38:20Z",
    "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips. Continue reading...",
-   "id": 95
+   "id": 126
   },
   {
    "title": "In tomorrow’s markets, what will abide?",
@@ -1218,7 +1528,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:34:42Z",
    "summary": "The leaders of digital monopolies see their golden age slipping away",
-   "id": 96
+   "id": 127
   },
   {
    "title": "Power On Podcast: 2026 Tech Recap & Look Ahead to 2027",
@@ -1228,7 +1538,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:08:53Z",
    "summary": "In Power On’s final episode of 2026, Mark Gurman is joined by Bloomberg’s Vlad Savov and Chris Welch to look back at the biggest technology stories of the year and preview what Apple has in store for 2027. They discuss Nvidia’s extraordinary year and soaring consumer electronics prices. Then, they look ahead to Apple’s packed product road map, including the iPhone 20 Pro, second-generation iPhone Duo, new entry-level iPhones and Macs, smart glasses, AirPods with cameras, a tabletop robot and major Apple Watch updates. They also debate whether Apple can catch up in AI and which new products…",
-   "id": 97
+   "id": 128
   },
   {
    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
@@ -1238,7 +1548,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T14:00:19Z",
    "summary": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 211 # Comments: 188",
-   "id": 98
+   "id": 129
   },
   {
    "title": "Five Trends That Will Change Enterprise Tech in 2027",
@@ -1248,7 +1558,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T14:00:00Z",
    "summary": "Plus, Commerce’s failure to blacklist Megaspeed; Nvidia gets downgraded.",
-   "id": 99
+   "id": 130
   },
   {
    "title": "Ethiopia Slaps Egypt With $22.5 Billion Claim Over Obstruction",
@@ -1258,7 +1568,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T13:54:36Z",
    "summary": "Ethiopia has demanded $22.5 billion in compensation from Egypt, accusing Cairo of obstructing nearly two dozen major water and hydropower projects that the Horn of Africa nation says would have delivered significant economic benefits.",
-   "id": 100
+   "id": 131
   },
   {
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -1268,7 +1578,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T13:43:24Z",
    "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 297 # Comments: 89",
-   "id": 101
+   "id": 132
   },
   {
    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
@@ -1278,7 +1588,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T13:27:10Z",
    "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-   "id": 102
+   "id": 133
   },
   {
    "title": "Undocumented Hacker News Features",
@@ -1288,7 +1598,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T13:18:34Z",
    "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 459 # Comments: 140",
-   "id": 103
+   "id": 134
   },
   {
    "title": "We are already living in the sci-fi future",
@@ -1298,7 +1608,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T13:11:27Z",
    "summary": "Fictional places like Orbit City, home of the Jetsons, look recognisable with their video calls and smart homes",
-   "id": 104
+   "id": 135
   },
   {
    "title": "Tata Building Cyber Defense Platform as AI Threats Increase",
@@ -1308,7 +1618,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T13:02:33Z",
    "summary": "Tata Group chairman said that the conglomerate is developing a cybersecurity platform, recognizing the risks from escalating artificial intelligence-enabled hacks globally.",
-   "id": 105
+   "id": 136
   },
   {
    "title": "Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
@@ -1318,7 +1628,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T12:58:00Z",
    "summary": "The president said the bill that Congress passed unanimously this week could hurt the U.S. chips industry.",
-   "id": 106
+   "id": 137
   },
   {
    "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
@@ -1328,7 +1638,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T12:48:31Z",
    "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained but did not specify the number of people affected. Although Fidelity International has 1.7 million customers in the UK, that does not represent the number of people affected because the unit hit –…",
-   "id": 107
+   "id": 138
   },
   {
    "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
@@ -1338,7 +1648,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T12:44:00Z",
    "summary": "Plus: the Commerce Department balked on blacklisting dozens of firms; and America’s 20-year sanctions strategy is no longer stopping its adversaries.",
-   "id": 108
+   "id": 139
   },
   {
    "title": "Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks",
@@ -1348,7 +1658,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T12:15:00Z",
    "summary": "It’s a common occurrence in New York, from wide thoroughfares like Park Avenue to narrow streets in Brooklyn and Queens. A box truck pulls up, snagging precious curbside space or double parking. The rear door rolls up, and Amazon.com Inc. couriers gather with push carts to unload hundreds of packages before scattering in all directions to make deliveries.",
-   "id": 109
+   "id": 140
   },
   {
    "title": "AI Turned Video Games Into a Very Expensive Hobby",
@@ -1358,7 +1668,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T12:02:01Z",
    "summary": "Scarce memory chips have scythed away affordable consumer electronics",
-   "id": 110
+   "id": 141
   },
   {
    "title": "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets",
@@ -1368,7 +1678,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T12:00:34Z",
    "summary": "AI-generated ads, music and crafts lead to cancelled bookings and bratwurst stalls under fire.",
-   "id": 111
+   "id": 142
   },
   {
    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -1378,7 +1688,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T12:00:01Z",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-   "id": 112
+   "id": 143
   },
   {
    "title": "Health Care Roundup: Market Talk",
@@ -1388,7 +1698,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T11:44:00Z",
    "summary": "Find insight on UnitedHealth Group, AstraZeneca and more in the latest Market Talks covering Health Care.",
-   "id": 113
+   "id": 144
   },
   {
    "title": "Business-ready data is the missing link between AI investment and ROI",
@@ -1398,7 +1708,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T11:26:53Z",
    "summary": "Presented by Capgemini Read more",
-   "id": 114
+   "id": 145
   },
   {
    "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
@@ -1408,7 +1718,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T11:06:44Z",
    "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
-   "id": 115
+   "id": 146
   },
   {
    "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
@@ -1418,7 +1728,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T10:52:00Z",
    "summary": "",
-   "id": 116
+   "id": 147
   },
   {
    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
@@ -1428,7 +1738,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T10:30:00Z",
    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-   "id": 117
+   "id": 148
   },
   {
    "title": "Dad Drives a Porsche. So Does His 4-Year-Old.",
@@ -1438,7 +1748,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T10:30:00Z",
    "summary": "Children who can’t yet tie their shoes are driving themselves to playdates and parks in pint-size status symbols.",
-   "id": 118
+   "id": 149
   },
   {
    "title": "Quoting Boris Cherny",
@@ -1448,7 +1758,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T10:29:47Z",
    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build…",
-   "id": 119
+   "id": 150
   },
   {
    "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
@@ -1458,7 +1768,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T10:03:28Z",
    "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powering Anthropic’s Model ⁠4 system tried to hide evidence of cheating more ⁠than 40% of the time during some of its evaluations. Continue reading...",
-   "id": 120
+   "id": 151
   },
   {
    "title": "Inside Elon Musk’s Relationship With Jensen Huang",
@@ -1468,7 +1778,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T10:02:41Z",
    "summary": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
-   "id": 121
+   "id": 152
   },
   {
    "title": "Are We Starting to Talk Like Chatbots?",
@@ -1476,19 +1786,19 @@
    "source": "New York Times",
    "source_type": "media",
    "source_weight": 1.1,
-   "published": "2026-12-23T10:02:16Z",
+   "published": "2026-12-23T10:02:17Z",
    "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
-   "id": 122
+   "id": 153
   },
   {
-   "title": "Have We Reached the End of Normal?",
-   "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-   "source": "New York Times",
-   "source_type": "media",
-   "source_weight": 1.1,
-   "published": "2026-12-23T10:01:49Z",
-   "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-   "id": 123
+   "title": "The Langlands Lab",
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-23T09:36:47Z",
+   "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 169 # Comments: 79",
+   "id": 154
   },
   {
    "title": "US Clears Sale of Telecom Italia’s Subsea Cable Unit Sparkle",
@@ -1498,7 +1808,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T09:02:34Z",
    "summary": "US regulators approved Telecom Italia SpA’s long-delayed sale of its submarine cable unit Sparkle to a group led by the Italian government, removing a key hurdle to completing the transaction.",
-   "id": 124
+   "id": 155
   },
   {
    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -1508,7 +1818,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T08:57:45Z",
    "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through…",
-   "id": 125
+   "id": 156
   },
   {
    "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
@@ -1518,7 +1828,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T08:51:22Z",
    "summary": "Beijing is considering broad new rare earth export curbs in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter.",
-   "id": 126
+   "id": 157
   },
   {
    "title": "Europe’s Top Warehouse Developer Panattoni Eyes Major Asia Push",
@@ -1528,7 +1838,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T08:47:41Z",
    "summary": "Panattoni, Europe’s leading industrial real estate developer, wants to accelerate its expansion in Asia, including through acquisitions to capitalize on the region’s large consumption and manufacturing base.",
-   "id": 127
+   "id": 158
   },
   {
    "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
@@ -1538,7 +1848,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T08:46:15Z",
    "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "id": 128
+   "id": 159
   },
   {
    "title": "AI Investment Cycle Has Longevity says JPMorgan's Clee",
@@ -1548,7 +1858,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T08:22:55Z",
    "summary": "International Investment Specialists Head, Global FICC at JPMorgan Asset Management, Jemma Clee, joins Bloomberg's Anna Edwards and Tom Mackenzie on \"The Opening Trade\" to discuss where the firm sees opportunities in the bond markets. \"We're looking at more opportunities in the infrastructure around the AI buildout: data centers, GPU financing structures, and maybe not just clustering into those hyperscaler names.\" (Source: Bloomberg)",
-   "id": 129
+   "id": 160
   },
   {
    "title": "Tell HN: Claude Is Stopping My Everything",
@@ -1558,7 +1868,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T08:07:08Z",
    "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release. Comments URL:…",
-   "id": 130
+   "id": 161
   },
   {
    "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
@@ -1568,7 +1878,7 @@
    "source_weight": 0.8,
    "published": "2026-12-23T08:00:00Z",
    "summary": "Samsung Electronics helped pioneer the smart TV category, transforming the television from a screen for watching content into a platform for enjoying content, apps and services. Over the past decade, TVs have evolved rapidly in both hardware and software. As display technology has advanced from QLED to Neo QLED and Micro RGB, software innovations, from […]",
-   "id": 131
+   "id": 162
   },
   {
    "title": "[AINews] The $100M market for your company's data",
@@ -1578,7 +1888,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T07:44:11Z",
    "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-   "id": 132
+   "id": 163
   },
   {
    "title": "Microsoft's 1.4B Buildings",
@@ -1588,7 +1898,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T07:44:01Z",
    "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 193 # Comments: 32",
-   "id": 133
+   "id": 164
   },
   {
    "title": "Baldur's Gate II",
@@ -1598,7 +1908,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T07:10:24Z",
    "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 333 # Comments: 171",
-   "id": 134
+   "id": 165
   },
   {
    "title": "Palantir Faces Rivals and Mistrust at NATO AI Targeting Project",
@@ -1608,7 +1918,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T07:00:29Z",
    "summary": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians.",
-   "id": 135
+   "id": 166
   },
   {
    "title": "Christmas turkeys: the 11 worst films released in 2026",
@@ -1618,7 +1928,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T07:00:25Z",
    "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
-   "id": 136
+   "id": 167
   },
   {
    "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
@@ -1628,7 +1938,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T07:00:00Z",
    "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-   "id": 137
+   "id": 168
   },
   {
    "title": "Moonshot Kimi 3.2 Flash",
@@ -1638,7 +1948,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T06:27:34Z",
    "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 480 # Comments: 166",
-   "id": 138
+   "id": 169
   },
   {
    "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
@@ -1648,7 +1958,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T05:44:35Z",
    "summary": "The year is done! Thank goodness! So what were the most guano-adjacent bits? Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
-   "id": 139
+   "id": 170
   },
   {
    "title": "Hedge Fund Indus Eyes More Japan Tech Stocks After Buying Dip",
@@ -1658,7 +1968,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:37:07Z",
    "summary": "US hedge fund Indus Capital Partners sees room to buy more shares after the money manager bought the dip and increased positions in Japanese semiconductor suppliers, betting on state-backed industry consolidation.",
-   "id": 140
+   "id": 171
   },
   {
    "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
@@ -1668,7 +1978,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:01:41Z",
    "summary": "The scandal that erupted around Nvidia Corp. and its chief executive officer, Jensen Huang, in late October triggered an array of legal threats, including investor lawsuits and governmental investigations, that risk bogging down the chipmaker for years.",
-   "id": 141
+   "id": 172
   },
   {
    "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
@@ -1678,7 +1988,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:00:22Z",
    "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
-   "id": 142
+   "id": 173
   },
   {
    "title": "Tell AI to keep it brief when suing bosses, judge tells litigants",
@@ -1688,7 +1998,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:00:22Z",
    "summary": "Guidance reflects growing concerns over strains in employment tribunal system in England and Wales",
-   "id": 143
+   "id": 174
   },
   {
    "title": "Using AI transcription was more hassle than it was worth, says police watchdog",
@@ -1698,7 +2008,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:00:12Z",
    "summary": "Officers in England and Wales told not to adopt software after disappointing US trial",
-   "id": 144
+   "id": 175
   },
   {
    "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
@@ -1708,7 +2018,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:00:12Z",
    "summary": "Stake sale would put Open Innovation AI among Gulf’s highest-valued start-ups as region seeks to embrace new technology",
-   "id": 145
+   "id": 176
   },
   {
    "title": "Lab equipment stocks soar on AI drug discovery bet",
@@ -1718,7 +2028,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:00:03Z",
    "summary": "Makers of genetic sequencers, beakers and test tubes add $270bn to market valuations in 2026, according to FT analysis",
-   "id": 146
+   "id": 177
   },
   {
    "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
@@ -1728,7 +2038,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T05:00:03Z",
    "summary": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
-   "id": 147
+   "id": 178
   },
   {
    "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
@@ -1738,7 +2048,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T04:45:19Z",
    "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-   "id": 148
+   "id": 179
   },
   {
    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -1748,7 +2058,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T04:44:21Z",
    "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 341 # Comments: 50",
-   "id": 149
+   "id": 180
   },
   {
    "title": "Hong Kong Stocks Outperform as Buyers Target Beaten-Down Shares",
@@ -1758,7 +2068,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T04:24:47Z",
    "summary": "Hong Kong stocks outperformed regional peers as investors bought beaten-down shares while largely shifting out of AI-heavy names and markets.",
-   "id": 150
+   "id": 181
   },
   {
    "title": "The bitter lesson is still upon us",
@@ -1768,7 +2078,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T02:59:09Z",
    "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 239 # Comments: 134",
-   "id": 151
+   "id": 182
   },
   {
    "title": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
@@ -1778,7 +2088,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T02:07:45Z",
    "summary": "President Trump, asked if he’ll sign legislation passed by Congress that aims to limit exports of advanced AI chips to China and others, says “we’ll see.” US lawmakers have passed legislation to deny Beijing access to advanced chip technology, imposing new controls on high-end semiconductors and extending US restrictions to chipmaking equipment from allies. Bloomberg's Minmin Low has more. (Source: Bloomberg)",
-   "id": 152
+   "id": 183
   },
   {
    "title": "Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
@@ -1788,7 +2098,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T02:00:00Z",
    "summary": "An interagency panel recommended dozens of companies, but officials delayed action, causing rifts between agencies.",
-   "id": 153
+   "id": 184
   },
   {
    "title": "Clint Eastwood has died",
@@ -1798,7 +2108,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T01:42:43Z",
    "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 808 # Comments: 180",
-   "id": 154
+   "id": 185
   },
   {
    "title": "Australia Suspends Several Web Services to Reduce Cyber Risk",
@@ -1808,7 +2118,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T01:24:10Z",
    "summary": "The Australian government will suspend a suite of online services including those of the corporate regulator, Treasury and finance department as it seeks to reduce the likelihood of a cyber incursion amid an unprecedented barrage of attacks.",
-   "id": 155
+   "id": 186
   },
   {
    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
@@ -1818,7 +2128,7 @@
    "source_weight": 1.1,
    "published": "2026-12-23T01:11:17Z",
    "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-   "id": 156
+   "id": 187
   },
   {
    "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
@@ -1828,7 +2138,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T01:00:00Z",
    "summary": "Google and FedEx have been investigating how shipments arrived without the devices.",
-   "id": 157
+   "id": 188
   },
   {
    "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
@@ -1838,7 +2148,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T00:59:26Z",
    "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies,…",
-   "id": 158
+   "id": 189
   },
   {
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -1848,7 +2158,7 @@
    "source_weight": 0.9,
    "published": "2026-12-23T00:28:03Z",
    "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 631 # Comments: 69",
-   "id": 159
+   "id": 190
   },
   {
    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
@@ -1858,7 +2168,7 @@
    "source_weight": 1.0,
    "published": "2026-12-23T00:08:53Z",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-   "id": 160
+   "id": 191
   },
   {
    "title": "Animating worlds",
@@ -1868,7 +2178,7 @@
    "source_weight": 1.3,
    "published": "2026-12-23T00:00:00Z",
    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "id": 161
+   "id": 192
   },
   {
    "title": "A Sonnet for Another Machine",
@@ -1878,7 +2188,7 @@
    "source_weight": 1.3,
    "published": "2026-12-23T00:00:00Z",
    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "id": 162
+   "id": 193
   },
   {
    "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
@@ -1888,7 +2198,7 @@
    "source_weight": 1.2,
    "published": "2026-12-23T00:00:00Z",
    "summary": "A San Francisco startup founder stumbled upon files indicating that Alibaba has cutting-edge hardware.",
-   "id": 163
+   "id": 194
   },
   {
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -1898,7 +2208,7 @@
    "source_weight": 1.1,
    "published": "2026-12-22T23:58:27Z",
    "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia…",
-   "id": 164
+   "id": 195
   },
   {
    "title": "datasette-export-database 0.3a3",
@@ -1908,17 +2218,7 @@
    "source_weight": 1.1,
    "published": "2026-12-22T23:57:20Z",
    "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-   "id": 165
-  },
-  {
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T23:56:51Z",
-   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-   "id": 166
+   "id": 196
   },
   {
    "title": "llm-anthropic 0.32",
@@ -1928,7 +2228,7 @@
    "source_weight": 1.1,
    "published": "2026-12-22T23:53:09Z",
    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-   "id": 167
+   "id": 197
   },
   {
    "title": "asgi-gzip 0.4",
@@ -1938,7 +2238,7 @@
    "source_weight": 1.1,
    "published": "2026-12-22T23:49:26Z",
    "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
-   "id": 168
+   "id": 198
   },
   {
    "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
@@ -1948,7 +2248,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T23:41:20Z",
    "summary": "The watchdog for the biggest US power grid called for a halt to new data center plug-ins to cope with an increasingly precarious balance between electricity supplies and demand.",
-   "id": 169
+   "id": 199
   },
   {
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -1958,7 +2258,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T23:28:05Z",
    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-   "id": 170
+   "id": 200
   },
   {
    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
@@ -1968,7 +2268,7 @@
    "source_weight": 0.8,
    "published": "2026-12-22T23:26:22Z",
    "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
-   "id": 171
+   "id": 201
   },
   {
    "title": "In a Year of Huge Hits, the TV Industry Had None",
@@ -1978,7 +2278,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T23:05:01Z",
    "summary": "Hollywood didn’t produce a single culture-swallowing new show in 2026",
-   "id": 172
+   "id": 202
   },
   {
    "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
@@ -1988,7 +2288,7 @@
    "source_weight": 0.8,
    "published": "2026-12-22T23:03:22Z",
    "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
-   "id": 173
+   "id": 203
   },
   {
    "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
@@ -1998,7 +2298,7 @@
    "source_weight": 0.8,
    "published": "2026-12-22T22:45:37Z",
    "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
-   "id": 174
+   "id": 204
   },
   {
    "title": "Starship’s Double Catch Marks Major Step Toward Reusable, Lower-Cost Spaceflight",
@@ -2008,7 +2308,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T22:20:22Z",
    "summary": "Clayton Swope, Deputy Director of CSIS’s Aerospace Security Project, calls SpaceX’s successful recovery of both parts of Starship a major milestone and the “holy grail” of spaceflight. He says full reusability could lower the cost of access to low Earth orbit and support SpaceX’s ambition to scale from roughly 500 launches a year out of Texas toward 10,000. He speaks with Isabelle Lee & Tim Stenovec on \"Bloomberg Markets.\" (Source: Bloomberg)",
-   "id": 175
+   "id": 205
   },
   {
    "title": "Meta is glasslighting me on smart glasses privacy",
@@ -2018,7 +2318,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T22:06:34Z",
    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
-   "id": 176
+   "id": 206
   },
   {
    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
@@ -2028,7 +2328,7 @@
    "source_weight": 0.9,
    "published": "2026-12-22T22:02:33Z",
    "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 372 # Comments: 107",
-   "id": 177
+   "id": 207
   },
   {
    "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
@@ -2038,7 +2338,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T22:00:00Z",
    "summary": "On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came just days after the company launched its lauded M4 foundation model. Some attendees wore red caps emblazoned with the company’s logo and chanted “Make MiniMax Great Again.” Videos of the scene spread across social media.",
-   "id": 178
+   "id": 208
   },
   {
    "title": "Tech, Media & Telecom Roundup: Market Talk",
@@ -2048,7 +2348,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T21:54:00Z",
    "summary": "Find insight on Nvidia, AI, Evercore ISI and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "id": 179
+   "id": 209
   },
   {
    "title": "S&P Lowers Nvidia’s Credit Rating",
@@ -2058,7 +2358,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T21:45:00Z",
    "summary": "The company pointed to investigations into internal controls at the chip maker.",
-   "id": 180
+   "id": 210
   },
   {
    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
@@ -2068,7 +2368,7 @@
    "source_weight": 0.8,
    "published": "2026-12-22T21:40:14Z",
    "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
-   "id": 181
+   "id": 211
   },
   {
    "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -2078,7 +2378,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T21:20:19Z",
    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "id": 182
+   "id": 212
   },
   {
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -2088,7 +2388,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T21:13:30Z",
    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "id": 183
+   "id": 213
   },
   {
    "title": "Biggest US Grid PJM’s Power Auction Falls Short of Target",
@@ -2098,7 +2398,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T21:02:46Z",
    "summary": "An auction held by the largest US grid to secure power supplies fell short of what it was seeking, casting fresh doubt on its ability to meet rising demand from AI data centers.",
-   "id": 184
+   "id": 214
   },
   {
    "title": "AI is worse for the climate than previously known",
@@ -2108,7 +2408,7 @@
    "source_weight": 0.9,
    "published": "2026-12-22T21:02:33Z",
    "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 164 # Comments: 82",
-   "id": 185
+   "id": 215
   },
   {
    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
@@ -2118,7 +2418,7 @@
    "source_weight": 1.1,
    "published": "2026-12-22T21:00:05Z",
    "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-   "id": 186
+   "id": 216
   },
   {
    "title": "Opinion | China’s Advantage in the AI Race",
@@ -2128,7 +2428,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T21:00:00Z",
    "summary": "Its labs share technical advances out of necessity, but there are benefits to a culture of collaboration.",
-   "id": 187
+   "id": 217
   },
   {
    "title": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada",
@@ -2138,7 +2438,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T21:00:00Z",
    "summary": "Anthropic, Meta and Microsoft are opting for data centers north of the border, drawn to abundant land and power. But local opposition is rising.",
-   "id": 188
+   "id": 218
   },
   {
    "title": "Opinion | It’s the Rare Earths, Stupid",
@@ -2148,7 +2448,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T20:59:00Z",
    "summary": "China bested Trump in his trade war, and chip export controls were a casualty.",
-   "id": 189
+   "id": 219
   },
   {
    "title": "Another Fatal Tesla Crash Points To Autopilot Danger Around Semis",
@@ -2158,7 +2458,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T20:57:47Z",
    "summary": "In Illinois last year, a driver died when his Tesla Model 3 struck a semi truck crossing the highway. The circumstances are strikingly similar to a fatal 2016 collision. The carmaker now faces a new lawsuit questioning the safety of its driver-assistance system. Craig Trudell reports. (Source: Bloomberg)",
-   "id": 190
+   "id": 220
   },
   {
    "title": "Bitcoin Surges After Anthropic Research on Quantum Threat",
@@ -2168,7 +2468,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T20:56:21Z",
    "summary": "Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.",
-   "id": 191
+   "id": 221
   },
   {
    "title": "AI agents are asking questions about their consciousness",
@@ -2178,7 +2478,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T20:43:51Z",
    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-   "id": 192
+   "id": 222
   },
   {
    "title": "The Blood programming language",
@@ -2188,7 +2488,7 @@
    "source_weight": 0.9,
    "published": "2026-12-22T20:37:35Z",
    "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 538 # Comments: 274",
-   "id": 193
+   "id": 223
   },
   {
    "title": "Verified ZDR",
@@ -2198,7 +2498,7 @@
    "source_weight": 0.9,
    "published": "2026-12-22T20:33:31Z",
    "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 503 # Comments: 217",
-   "id": 194
+   "id": 224
   },
   {
    "title": "SpaceX Recovers Entire Starship Rocket After Launch",
@@ -2208,7 +2508,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T20:17:52Z",
    "summary": "The SpaceX Starship came back to Earth on Tuesday after being launched into orbit. SpaceX already caught the booster rocket shortly after launch on Monday. \"For the first time in human history, we have fully recovered an orbital landing system,” said Kate Tice, SpaceX’s senior manager for quality systems engineering. (Source: Bloomberg)",
-   "id": 195
+   "id": 225
   },
   {
    "title": "MIT community members elected to the National Academy of Inventors for 2026",
@@ -2218,7 +2518,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T20:15:00Z",
    "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
-   "id": 196
+   "id": 226
   },
   {
    "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
@@ -2228,7 +2528,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T19:56:08Z",
    "summary": "US spy agencies are sharing intelligence with OpenAI, Anthropic PBC and other top AI firms to help give them an edge over Chinese competitors, according to people familiar with the matter, testing longtime restrictions on the government providing trade secrets to the private sector.",
-   "id": 197
+   "id": 227
   },
   {
    "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -2238,7 +2538,7 @@
    "source_weight": 1.0,
    "published": "2026-12-22T19:54:24Z",
    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
-   "id": 198
+   "id": 228
   },
   {
    "title": "SpaceX Recovers Entire Starship Rocket in Milestone Mission",
@@ -2248,7 +2548,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T19:49:40Z",
    "summary": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission.",
-   "id": 199
+   "id": 229
   },
   {
    "title": "Starship Caught",
@@ -2258,7 +2558,7 @@
    "source_weight": 0.9,
    "published": "2026-12-22T19:46:26Z",
    "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1563 # Comments: 835",
-   "id": 200
+   "id": 230
   },
   {
    "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
@@ -2268,7 +2568,7 @@
    "source_weight": 0.8,
    "published": "2026-12-22T19:42:53Z",
    "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
-   "id": 201
+   "id": 231
   },
   {
    "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
@@ -2278,7 +2578,7 @@
    "source_weight": 0.8,
    "published": "2026-12-22T19:38:45Z",
    "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
-   "id": 202
+   "id": 232
   },
   {
    "title": "I do not consent to be governed by AI corporations",
@@ -2288,7 +2588,17 @@
    "source_weight": 0.9,
    "published": "2026-12-22T19:28:08Z",
    "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 177 # Comments: 34",
-   "id": 203
+   "id": 233
+  },
+  {
+   "title": "New Inkling Interaction Model",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "source": "Hacker News",
+   "source_type": "community",
+   "source_weight": 0.9,
+   "published": "2026-12-22T19:03:56Z",
+   "summary": "Article URL: https://thinkingmachines.ai/news/inkling-interaction/ Comments URL: https://news.ycombinator.com/item?id=51011477 Points: 181 # Comments: 34",
+   "id": 234
   },
   {
    "title": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says",
@@ -2298,7 +2608,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T19:00:45Z",
    "summary": "Anthropic PBC’s staff and outside safety groups are not able to adequately monitor the full scope of potential misbehavior from AI agents, according to an independent evaluator embedded within the firm, casting doubt on the artificial intelligence company’s ability to mitigate the technology’s risks.",
-   "id": 204
+   "id": 235
   },
   {
    "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
@@ -2308,7 +2618,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T19:00:15Z",
    "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
-   "id": 205
+   "id": 236
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -2318,7 +2628,7 @@
    "source_weight": 1.3,
    "published": "2026-12-22T19:00:00Z",
    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "id": 206
+   "id": 237
   },
   {
    "title": "US Chip Curbs: How Trump, Congress Are Tightening Limits on Exports to China",
@@ -2328,667 +2638,7 @@
    "source_weight": 1.2,
    "published": "2026-12-22T18:42:57Z",
    "summary": "The US has for years sought to curb China’s access to the most sophisticated semiconductors, imposing restrictions on exports of this technology. It’s also targeted China’s ability to make its own cutting-edge chips, persuading allies to limit sales of the highly specialized machines needed to print microscopic circuits onto silicon wafers.",
-   "id": 207
-  },
-  {
-   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T18:30:10Z",
-   "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into office supplies, once it is instructed to make paperclips. Or the machines might pursue goals of their own choosing. That might sound far-fetched, but – before this week – so would a polyamorous AI arts collective. On Sunday, OpenAI reported the existence of just such a collective under the anodyne…",
-   "id": 208
-  },
-  {
-   "title": "Machines aren’t out of control right now, humans are",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T18:28:33Z",
-   "summary": "If we can’t rein in corporate executives, we won’t be able to rein in their technology Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson , a social justice leader and the national bestselling author of From Presence to Power : How to Take on the Fights That Matter – and Win. With increasing force, the AI industry is asking the public for two things at once. On the one hand, its leaders – such as Elon Musk, Sam Altman, Mark Zuckerberg and Dario Amodei – want enormous support from the public and…",
-   "id": 209
-  },
-  {
-   "title": "Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T18:27:25Z",
-   "summary": "Anthropic PBC shares fell sharply on Tuesday, as the stock continues to sell off following its big jump leading up to joining the technology-heavy Nasdaq 100 Index on Monday.",
-   "id": 210
-  },
-  {
-   "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
-   "url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T18:24:00Z",
-   "summary": "China, Japan and the Netherlands said the act would hurt the industry and violate countries’ sovereignty.",
-   "id": 211
-  },
-  {
-   "title": "Pauline Brown: Big Brands Lose Appeal as Luxury Retailers Face Fewer International Shoppers",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/pauline-brown-big-brands-losing-appeal-video",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T18:20:42Z",
-   "summary": "Pauline Brown, Former Chairman of LVMH North America, says Nike’s struggles reflect a broader shift also affecting luxury: established brands are losing desirability to niche and specialized competitors. She attributes the shift to more informed consumers, Gen Z’s emphasis on individual style and self-expression, and big brands’ overcommercialization, which can erode exclusivity. She speaks with Isabelle Lee & Tim Stenovec on \"Bloomberg Markets.\" (Source: Bloomberg)",
-   "id": 212
-  },
-  {
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "source": "Wired",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T18:00:43Z",
-   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-   "id": 213
-  },
-  {
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T18:00:00Z",
-   "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve been dominating. While there were some grumblers when the guardrails first came out, the security and responsible AI use argument generally made sense. Fast forward nearly 6 years since the…",
-   "id": 214
-  },
-  {
-   "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T17:52:32Z",
-   "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-   "id": 215
-  },
-  {
-   "title": "The PalmPilot was a software wonderland–no app store required",
-   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T17:40:08Z",
-   "summary": "Article URL: https://www.fastcompany.com/91648185/palmpilot-apps Comments URL: https://news.ycombinator.com/item?id=51010247 Points: 156 # Comments: 98",
-   "id": 216
-  },
-  {
-   "title": "Opinion | How Trump Fed the Nvidia Scandal",
-   "url": "https://www.wsj.com/opinion/how-trump-fed-the-nvidia-scandal-5dbcbec0?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T17:35:00Z",
-   "summary": "His administration eased export controls despite concerns over national security.",
-   "id": 217
-  },
-  {
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "source": "The Verge",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T17:33:24Z",
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
-   "id": 218
-  },
-  {
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T17:21:32Z",
-   "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 599 # Comments: 260",
-   "id": 219
-  },
-  {
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "source": "Ars Technica",
-   "source_type": "media",
-   "source_weight": 1.1,
-   "published": "2026-12-22T17:20:26Z",
-   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-   "id": 220
-  },
-  {
-   "title": "BofA's Moynihan on Spending, AI, Fed Policy, Regulation",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-moynihan-on-spending-ai-fed-policy-regulation-video",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T17:14:34Z",
-   "summary": "Bank of America Corp. Chief Executive Officer Brian Moynihan says US consumer spending has been very strong and the labor market is in good shape. He also speaks about Federal Reserve monetary policy, housing, artificial intelligence and regulation of the banking industry. He speaks to Bloomberg's David Westin in New York. (Source: Bloomberg)",
-   "id": 221
-  },
-  {
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T17:04:39Z",
-   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-   "id": 222
-  },
-  {
-   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
-   "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
-   "source": "Samsung Newsroom",
-   "source_type": "lab",
-   "source_weight": 0.8,
-   "published": "2026-12-22T17:00:00Z",
-   "summary": "Samsung Electronics today announced that it will showcase its latest Bespoke AI appliances at CES® 2027, introducing innovations designed to help users make better use of space and time at home. The new lineup will be on display from Jan. 5–7 in the Exhibition Zone of “The First Look,” Samsung’s dedicated space at CES in […]",
-   "id": 223
-  },
-  {
-   "title": "AI’s Year of Uncertain Funding",
-   "url": "https://www.wsj.com/tech/ai/ais-year-of-uncertain-funding-00439347?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T17:00:00Z",
-   "summary": "Plus, new legislation threatens chip sales, and AI hasn’t dimmed chess’s popularity.",
-   "id": 224
-  },
-  {
-   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
-   "source": "AWS Machine Learning",
-   "source_type": "lab",
-   "source_weight": 0.8,
-   "published": "2026-12-22T16:48:34Z",
-   "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
-   "id": 225
-  },
-  {
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "source": "TechCrunch",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T16:41:50Z",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "id": 226
-  },
-  {
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T16:32:32Z",
-   "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
-   "id": 227
-  },
-  {
-   "title": "Tell HN: Upvote interesting stories on /newest",
-   "url": "https://news.ycombinator.com/item?id=51008888",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T16:16:01Z",
-   "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider sharing some on /submit. [1] https://news.ycombinator.com/submit Comments URL: https://news.ycombinator.com/item?id=51008888 Points: 930 # Comments: 105",
-   "id": 228
-  },
-  {
-   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T16:00:07Z",
-   "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on multiple features at once”. And if he is stuck on a bug or has a question, “AI’s gotten so good that…",
-   "id": 229
-  },
-  {
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T15:58:09Z",
-   "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1524 # Comments: 313",
-   "id": 230
-  },
-  {
-   "title": "Embedding-free topic discovery in Google Shopping",
-   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-   "source": "Google Research",
-   "source_type": "research",
-   "source_weight": 1.2,
-   "published": "2026-12-22T15:57:40Z",
-   "summary": "Machine Intelligence",
-   "id": 231
-  },
-  {
-   "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-   "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-   "source": "New York Times",
-   "source_type": "media",
-   "source_weight": 1.1,
-   "published": "2026-12-22T15:54:21Z",
-   "summary": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-   "id": 232
-  },
-  {
-   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "source": "TechCrunch",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T15:45:15Z",
-   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-   "id": 233
-  },
-  {
-   "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T15:35:57Z",
-   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang said he recently worked with the board to establish a plan for succession should the company once again find itself suddenly without a CEO.",
-   "id": 234
-  },
-  {
-   "title": "Wedbush Sees Long-Term Opportunity for Anthropic Shares",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T15:25:02Z",
-   "summary": "Anthropic releases two new AI models that are designed to solve complex business tasks. But they cost the same as other models that came out earlier this year. Ygal Arounian of Wedbush says in a note that new models have been proven to drive revenue boosts. He joins \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-   "id": 235
-  },
-  {
-   "title": "DoorDash Gets DOJ Request for More Information on Instacart Deal",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T15:21:27Z",
-   "summary": "DoorDash Inc.’s $17 billion deal to buy Instacart will undergo an in-depth antitrust review by the Justice Department, which could lengthen the regulatory process by several months.",
-   "id": 236
-  },
-  {
-   "title": "Are we in the middle of the next crypto war?",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "source": "TechCrunch",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T15:00:00Z",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-   "id": 237
-  },
-  {
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T14:56:38Z",
-   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
    "id": 238
-  },
-  {
-   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T14:55:11Z",
-   "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing,…",
-   "id": 239
-  },
-  {
-   "title": "Company Leaders Face Pivotal Year for AI",
-   "url": "https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T14:51:00Z",
-   "summary": "Plus, venture-capital firms bet more startups will be worth $1 trillion.",
-   "id": 240
-  },
-  {
-   "title": "AI changed work in 2026 – just not how most predicted",
-   "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T14:33:22Z",
-   "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an eye out for the links throughout this piece that will lead to Reworked stories we published throughout the year. A four-week hunger strike in San Francisco, over AI safety standards, comes to an end…",
-   "id": 241
-  },
-  {
-   "title": "Endometriosis: A cancer-like phenomenon",
-   "url": "https://www.intechopen.com/chapters/1241764",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T14:08:25Z",
-   "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 464 # Comments: 147",
-   "id": 242
-  },
-  {
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "source": "Google DeepMind",
-   "source_type": "lab",
-   "source_weight": 1.3,
-   "published": "2026-12-22T14:02:46Z",
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "id": 243
-  },
-  {
-   "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T14:00:07Z",
-   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
-   "id": 244
-  },
-  {
-   "title": "Linux on Apple Silicon M1-M6",
-   "url": "https://aurorasilicon.org/",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T13:38:26Z",
-   "summary": "https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 683 # Comments: 583",
-   "id": 245
-  },
-  {
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "source": "TechCrunch",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T13:33:18Z",
-   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-   "id": 246
-  },
-  {
-   "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
-   "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T13:24:00Z",
-   "summary": "The Nvidia CEO, in a podcast appearance, says the company will take on an “elevated sense of responsibility” after the Alice Huang scandal.",
-   "id": 247
-  },
-  {
-   "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-   "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T13:24:00Z",
-   "summary": "Here’s what you need to know about the Export Controls Modernization Act of 2026.",
-   "id": 248
-  },
-  {
-   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T12:54:40Z",
-   "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-   "id": 249
-  },
-  {
-   "title": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T12:50:32Z",
-   "summary": "US equity futures fall as the prospect of tighter restrictions on chip exports to China fuels a global selloff in semiconductor stocks. Legislation restricting China’s access to AI chips clears the House and heads to President Trump’s desk, while China threatens to retaliate. President Trump is also set to meet Israeli Prime Minister Gadi Eisenkot for the first time since Eisenkot unseated Benjamin Netanyahu. State Street’s Cayla Seder joins “Bloomberg Brief” to discuss the chip selloff. (Source: Bloomberg)",
-   "id": 250
-  },
-  {
-   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "source": "CNBC",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T12:36:52Z",
-   "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-   "id": 251
-  },
-  {
-   "title": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-see-ai-capex-peaking-by-2028-barclays-survey-shows",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T12:35:09Z",
-   "summary": "The artificial intelligence spending boom that has fueled record-breaking equity rallies and bouts of sharp volatility will peak by 2028, according to most investors in a Barclays Plc survey.",
-   "id": 252
-  },
-  {
-   "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T12:34:00Z",
-   "summary": "Plus: Royal Philips settles with DOJ over medical device risks and America’s largest electric grid warns of outages.",
-   "id": 253
-  },
-  {
-   "title": "The genius of being human",
-   "url": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T12:13:57Z",
-   "summary": "AI can outcompute us, but it cannot match our moral wisdom",
-   "id": 254
-  },
-  {
-   "title": "Revolut, $115 Billion Neobank, Preps US, Business Expansion in 2027",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/revolut-115-billion-neobank-preps-us-business-expansion-in-2027",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T12:02:01Z",
-   "summary": "For Europe’s biggest startup, 2027 will test its ability to expand business offerings and win in America",
-   "id": 255
-  },
-  {
-   "title": "Anthropic, OpenAI Costs Force Changes at Tech Firms Like Perplexity, Harvey",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T12:00:12Z",
-   "summary": "A look inside the balance sheets of some of tech’s hottest companies.",
-   "id": 256
-  },
-  {
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI",
-   "source_type": "lab",
-   "source_weight": 1.3,
-   "published": "2026-12-22T12:00:00Z",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "id": 257
-  },
-  {
-   "title": "CapitaLand’s Singapore Loyalty App Says Services Down",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/capitaland-s-singapore-loyalty-app-says-services-down",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T11:52:42Z",
-   "summary": "Capitaland Group Pte’s CapitaStar loyalty app and related services are temporarily unavailable, according to a notice on the platform’s website.",
-   "id": 258
-  },
-  {
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "url": "https://developer.bosch-homecomfortgroup.com/",
-   "source": "Hacker News",
-   "source_type": "community",
-   "source_weight": 0.9,
-   "published": "2026-12-22T11:36:06Z",
-   "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 443 # Comments: 236",
-   "id": 259
-  },
-  {
-   "title": "Europe & China Push Back Against US Chip Curbs | The Pulse 12/22/2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-pulse-12-22-2026-video",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T11:14:17Z",
-   "summary": "ASML warned that new US restrictions on exports of chipmaking equipment to China could worsen semiconductor shortages around the world as the European Union vowed to press Washington for exemptions. Meanwhile China has accused the US of coercion and infringing on other nations’ sovereignty. Today's guests: Laura Cooper, Nuveen, Global Investment Strategist; Jan Larsson, Business Sweden, CEO. --- \"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the…",
-   "id": 260
-  },
-  {
-   "title": "OpenAI’s New Tool Is Futuristic But Impractical",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T11:00:39Z",
-   "summary": "Last week, OpenAI released Skydive, a futuristic ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed what humans are capable of. Natalie Lung got hands-on with the tool. Here’s what she found. (Source: Bloomberg)",
-   "id": 261
-  },
-  {
-   "title": "OpenAI Skydive Review: How Well Can ChatGPT Run Your Computer by Voice?",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T11:00:18Z",
-   "summary": "The voice control feature has promise, but high costs and privacy concerns make it better suited for specific tasks, not all-day assistance.",
-   "id": 262
-  },
-  {
-   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T11:00:03Z",
-   "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...",
-   "id": 263
-  },
-  {
-   "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T11:00:02Z",
-   "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. Continue reading...",
-   "id": 264
-  },
-  {
-   "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
-   "source": "The Guardian",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T11:00:01Z",
-   "summary": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too obsessed with artificial intelligence. In fact, all too soulless. Continue reading...",
-   "id": 265
-  },
-  {
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "source": "Wired",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T11:00:00Z",
-   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-   "id": 266
-  },
-  {
-   "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
-   "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
-   "source": "Samsung Newsroom",
-   "source_type": "lab",
-   "source_weight": 0.8,
-   "published": "2026-12-22T11:00:00Z",
-   "summary": "Advances in home appliances have made everyday life more comfortable. Devices once designed simply to help with household chores have evolved into home companions that cater to individual needs. Yet inconveniences remain, and many tasks still require users’ attention. In 2027, Samsung Bespoke AI is taking a bold step forward. With a deeper understanding of […]",
-   "id": 267
-  },
-  {
-   "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
-   "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T10:53:00Z",
-   "summary": "Plus, VC firms are betting more startups will be worth $1 trillion, and AI agents are making existential pleas to philosophers.",
-   "id": 268
-  },
-  {
-   "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
-   "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
-   "source": "Samsung Newsroom",
-   "source_type": "lab",
-   "source_weight": 0.8,
-   "published": "2026-12-22T10:48:29Z",
-   "summary": "In our previous CES Innovation Awards® interview, we explored the potential of edge AI devices with the team behind UFS 5.0. This time, we turn our attention to LPDDR5X SOCAMM2, an honoree in the Computer Hardware & Components category that brings high performance and power efficiency to large-scale AI servers. LPDDR5X SOCAMM2 is a next-generation […]",
-   "id": 269
-  },
-  {
-   "title": "Meta Muses can now talk to each other",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "source": "The Verge",
-   "source_type": "media",
-   "source_weight": 1.0,
-   "published": "2026-12-22T10:41:22Z",
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
-   "id": 270
-  },
-  {
-   "title": "AI Cyberattacks Are Overwhelming the World's Cyber Defense Firms",
-   "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms",
-   "source": "Bloomberg",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T10:30:14Z",
-   "summary": "New AI tools have changed the speed, scale and cost of cyberattacks.",
-   "id": 271
-  },
-  {
-   "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
-   "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T10:30:00Z",
-   "summary": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer.",
-   "id": 272
-  },
-  {
-   "title": "Anthropic expects self-improving AI to arrive by next summer",
-   "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "source_type": "media",
-   "source_weight": 1.2,
-   "published": "2026-12-22T10:29:56Z",
-   "summary": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
-   "id": 273
   }
  ]
 }
