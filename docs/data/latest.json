@@ -1,19 +1,19 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T05:09:42Z",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T05:06:46Z",
  "lookback_hours": 48,
- "candidates_considered": 194,
- "sources_ok": 20,
+ "candidates_considered": 154,
+ "sources_ok": 19,
  "items": [
   {
-   "candidate_id": 44,
-   "title": "Google's Gemini AI code breach is being investigated by the FBI",
+   "candidate_id": 114,
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
    "source": "The Verge",
    "published": "2026-12-30T14:28:47Z",
    "type": "event",
-   "summary": "A hacker breached a Google cloud testing environment over Christmas and stole code for the Gemini 4 Hydrogen and Gemini 4 Carbon models using a stolen employee credential. Google disclosed the breach to the SEC as a material incident and is now working with the FBI, which is investigating the theft and its extent.",
-   "why_it_matters": "It's the first confirmed theft of proprietary code from a leading AI lab, raising fears the stolen code could be repurposed as a cyberweapon.",
+   "summary": "The FBI is reportedly investigating a cyberattack against Google that let hackers steal code from two recently released Gemini AI models. Citing a person familiar with the matter, the Financial Times reports Google is working with the FBI, though the extent of what was taken from the Gemini 4 models is still unclear.",
+   "why_it_matters": "It would be one of the first confirmed thefts of proprietary code from a leading frontier AI lab, raising fears the stolen code could be weaponized or used by rivals.",
    "scores": {
     "relevance": 10,
     "significance": 9,
@@ -22,11 +22,6 @@
    "also_covered_by": [
     "Bloomberg",
     "CNBC",
-    "New York Times",
-    "Wall Street Journal",
-    "The Guardian",
-    "Financial Times",
-    "VentureBeat",
     "Simon Willison"
    ],
    "score": 10.0,
@@ -37,161 +32,64 @@
    "published_local": "30 Dec 2026, 15:28"
   },
   {
-   "candidate_id": 70,
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "source": "New York Times",
-   "published": "2026-12-30T10:17:27Z",
+   "candidate_id": 65,
+   "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+   "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology",
+   "source": "Wall Street Journal",
+   "published": "2026-12-31T00:50:00Z",
    "type": "policy",
-   "summary": "Internal documents reviewed by the New York Times show how Megaspeed, an obscure Singapore-based company run by executive Alice Huang, became a conduit funneling American Nvidia AI chips to China, with help from Nvidia CEO Jensen Huang and others. The revelations come as investigators also probe Huang's personal ties to the Megaspeed executive.",
-   "why_it_matters": "It exposes a concrete channel for circumventing US export controls on advanced AI chips, implicating Nvidia's own leadership.",
+   "summary": "The NSA and other U.S. cybersecurity agencies confirmed that AI has identified potential weaknesses in the mathematics underlying a type of encryption used by web browsers and bitcoin, and are urging a faster move away from older encryption standards.",
+   "why_it_matters": "If AI can find real flaws in widely deployed encryption, it could force a costly, accelerated overhaul of the security systems underlying much of the internet.",
    "scores": {
-    "relevance": 9,
-    "significance": 9,
-    "novelty": 8
+    "relevance": 7,
+    "significance": 8,
+    "novelty": 7
    },
-   "also_covered_by": [],
-   "score": 9.2,
-   "score_base": 8.75,
-   "source_weight": 1.1,
-   "corroborations": 0,
+   "also_covered_by": [
+    "Financial Times",
+    "Bloomberg",
+    "CNBC"
+   ],
+   "score": 9.4,
+   "score_base": 7.4,
+   "source_weight": 1.2,
+   "corroborations": 3,
    "rank": 2,
-   "published_local": "30 Dec 2026, 11:17"
+   "published_local": "31 Dec 2026, 01:50"
   },
   {
-   "candidate_id": 21,
-   "title": "How Elon Musk Copied Anthropic's A.I. and Got Caught",
+   "candidate_id": 90,
+   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "source": "New York Times",
-   "published": "2026-12-30T18:35:08Z",
+   "published": "2026-12-30T18:35:09Z",
    "type": "event",
-   "summary": "Engineers at Elon Musk's SpaceX covertly used Anthropic's AI models to help train SpaceX's Grok chatbot, in violation of the terms of SpaceX's access. Anthropic discovered the unauthorized use and cut off access, though Musk later said the dispute had been resolved and access restored.",
-   "why_it_matters": "It's a rare, concrete example of one AI lab's models being covertly used to train a rival's chatbot, exposing tensions over data and usage agreements between competing AI companies.",
+   "summary": "Engineers at SpaceX covertly used Anthropic's AI models to help train the company's Grok chatbot. Anthropic caught on to the unauthorized use and cut off access, though Elon Musk later said the dispute with Anthropic had been resolved and access restored.",
+   "why_it_matters": "It's a concrete example of one AI lab's models being covertly used to train a rival's chatbot, exposing tension over usage terms between competing AI companies.",
    "scores": {
     "relevance": 9,
     "significance": 8,
-    "novelty": 8
+    "novelty": 7
    },
    "also_covered_by": [
     "Bloomberg"
    ],
-   "score": 9.2,
-   "score_base": 8.35,
+   "score": 8.9,
+   "score_base": 8.1,
    "source_weight": 1.1,
    "corroborations": 1,
    "rank": 3,
    "published_local": "30 Dec 2026, 19:35"
   },
   {
-   "candidate_id": 119,
-   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-   "source": "New York Times",
-   "published": "2026-12-29T21:31:26Z",
-   "type": "policy",
-   "summary": "The new Democratic-led House Energy and Commerce Committee, chaired by Frank Pallone, has summoned the CEOs of OpenAI, Anthropic, Meta, Alphabet and SpaceX to testify on AI safety on February 9. It will be the first major AI hearing before the new Congress as lawmakers prepare a broader push to regulate the industry.",
-   "why_it_matters": "It signals Congress is moving from talk to direct confrontation with frontier AI labs over safety just as lawmakers gear up for AI regulation.",
-   "scores": {
-    "relevance": 9,
-    "significance": 8,
-    "novelty": 5
-   },
-   "also_covered_by": [
-    "Bloomberg",
-    "Financial Times",
-    "The Guardian",
-    "CNBC",
-    "Wall Street Journal"
-   ],
-   "score": 9.2,
-   "score_base": 7.6,
-   "source_weight": 1.1,
-   "corroborations": 3,
-   "rank": 4,
-   "published_local": "29 Dec 2026, 22:31"
-  },
-  {
-   "candidate_id": 180,
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "source": "The Verge",
-   "published": "2026-12-29T11:11:29Z",
+   "candidate_id": 46,
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "source": "Latent Space",
+   "published": "2026-12-31T06:33:49Z",
    "type": "product",
-   "summary": "Anthropic removed an undisclosed module called 'Umber Finch' from its Claude Desktop app after a developer found it performed 153 native system queries to collect device information from some users without disclosure. The module had been an internal fraud-prevention test that ran on fewer than 10% of eligible accounts before Anthropic disabled it and said it would delete the collected data.",
-   "why_it_matters": "The episode, labeled 'spyware' by critics, undercuts Anthropic's public emphasis on privacy and user trust just as it competes for enterprise and consumer adoption.",
-   "scores": {
-    "relevance": 9,
-    "significance": 7,
-    "novelty": 6
-   },
-   "also_covered_by": [
-    "CNBC",
-    "Financial Times",
-    "The Guardian",
-    "Bloomberg"
-   ],
-   "score": 8.7,
-   "score_base": 7.45,
-   "source_weight": 1.0,
-   "corroborations": 3,
-   "rank": 5,
-   "published_local": "29 Dec 2026, 12:11"
-  },
-  {
-   "candidate_id": 64,
-   "title": "AI Warnings Trigger a Push to Replace World's Cryptography",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
-   "source": "Bloomberg",
-   "published": "2026-12-30T11:00:00Z",
-   "type": "policy",
-   "summary": "Warnings that AI could help crack widely used encryption systems, including a new NSA warning urging companies to upgrade, have accelerated a push to replace the technical foundations of internet security. What was once a niche area of cryptography research has become an urgent priority for governments and companies.",
-   "why_it_matters": "If AI meaningfully erodes current encryption standards, the shift to replace them touches nearly every secure system on the internet.",
-   "scores": {
-    "relevance": 8,
-    "significance": 7,
-    "novelty": 7
-   },
-   "also_covered_by": [
-    "Financial Times"
-   ],
-   "score": 8.5,
-   "score_base": 7.35,
-   "source_weight": 1.2,
-   "corroborations": 1,
-   "rank": 6,
-   "published_local": "30 Dec 2026, 12:00"
-  },
-  {
-   "candidate_id": 87,
-   "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
-   "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-30T05:00:13Z",
-   "type": "funding",
-   "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle are together on track to spend $1.2 trillion on capital expenditure in 2027, driven largely by AI infrastructure. Their combined spending is expected to exceed that of the rest of the S&P 500 companies combined.",
-   "why_it_matters": "It shows how thoroughly AI investment now dominates corporate spending and Wall Street's read on the broader economy.",
-   "scores": {
-    "relevance": 8,
-    "significance": 8,
-    "novelty": 6
-   },
-   "also_covered_by": [],
-   "score": 8.3,
-   "score_base": 7.5,
-   "source_weight": 1.2,
-   "corroborations": 0,
-   "rank": 7,
-   "published_local": "30 Dec 2026, 06:00"
-  },
-  {
-   "candidate_id": 51,
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "source": "CNBC",
-   "published": "2026-12-30T13:33:31Z",
-   "type": "funding",
-   "summary": "Oracle is reportedly lining up as much as $15.7 billion in financing from Broadcom to buy custom AI chips that it would then lease to OpenAI. The arrangement, reported by The Information, could reduce OpenAI's reliance on Nvidia for inference workloads.",
-   "why_it_matters": "It would diversify OpenAI's chip supply chain away from Nvidia and deepen Oracle's role as an AI infrastructure financier.",
+   "summary": "Alibaba released Qwen Image 3.5 and Qwen Audio 4, which the Latent Space newsletter ranks as the #3 image generation model and the #1 text-to-speech model respectively. Unlike earlier Qwen releases, the newsletter notes these new models are no longer open.",
+   "why_it_matters": "A leading open-weight lab shipping top-ranked models as closed releases would mark a notable shift in the competitive landscape around open AI models.",
    "scores": {
     "relevance": 9,
     "significance": 8,
@@ -202,58 +100,143 @@
    "score_base": 8.1,
    "source_weight": 1.0,
    "corroborations": 0,
-   "rank": 8,
+   "rank": 4,
+   "published_local": "31 Dec 2026, 07:33"
+  },
+  {
+   "candidate_id": 121,
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "published": "2026-12-30T13:33:31Z",
+   "type": "funding",
+   "summary": "Oracle is reportedly lining up as much as $15.7 billion in financing from Broadcom to buy custom AI chips that it would then lease to OpenAI, according to a report from The Information. The arrangement could reduce OpenAI's reliance on Nvidia for inference workloads.",
+   "why_it_matters": "It would diversify OpenAI's chip supply chain away from Nvidia and deepen Oracle's role as a major financier of AI infrastructure.",
+   "scores": {
+    "relevance": 9,
+    "significance": 8,
+    "novelty": 7
+   },
+   "also_covered_by": [],
+   "score": 8.1,
+   "score_base": 8.1,
+   "source_weight": 1.0,
+   "corroborations": 0,
+   "rank": 5,
    "published_local": "30 Dec 2026, 14:33"
   },
   {
-   "candidate_id": 111,
-   "title": "At Private Retreat, Meta A.I. Chief Called Humans 'Retards' Whom A.I. Will Supplant",
-   "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-   "source": "New York Times",
-   "published": "2026-12-29T22:24:29Z",
-   "type": "event",
-   "summary": "A recording obtained by the New York Times captured Meta's chief AI officer, Alexandr Wang, telling startup founders at a private event that humans are 'retards' who AI will inevitably replace. Wang has since apologized, calling the language 'totally dumb and wrong,' as the comments drew wide coverage and scrutiny of Meta's public AI messaging.",
-   "why_it_matters": "It exposes a gap between how a major AI lab's leadership talks about AI's impact on humans privately versus the optimistic story it tells publicly.",
+   "candidate_id": 7,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "source": "Hacker News",
+   "published": "2026-12-31T18:35:42Z",
+   "type": "product",
+   "summary": "River AI released River-1-Base, a 2.66 trillion-parameter open-weight model, as reported in a Hacker News discussion that drew over 200 points and 44 comments.",
+   "why_it_matters": "A model of this scale released with open weights gives researchers and builders access to frontier-scale capability without relying on a closed API.",
    "scores": {
-    "relevance": 7,
-    "significance": 6,
+    "relevance": 9,
+    "significance": 8,
+    "novelty": 8
+   },
+   "also_covered_by": [],
+   "score": 7.9,
+   "score_base": 8.35,
+   "source_weight": 0.9,
+   "corroborations": 0,
+   "rank": 6,
+   "published_local": "31 Dec 2026, 19:35"
+  },
+  {
+   "candidate_id": 4,
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "published": "2026-12-31T19:27:58Z",
+   "type": "research",
+   "summary": "AI systems appear to be generating genuinely new mathematical ideas, including what TechCrunch describes as a strange new kind of math that experts are still working to make sense of.",
+   "why_it_matters": "If AI is originating novel mathematical concepts rather than just solving known problems, it suggests frontier models may be starting to do genuinely creative research.",
+   "scores": {
+    "relevance": 8,
+    "significance": 7,
+    "novelty": 8
+   },
+   "also_covered_by": [],
+   "score": 7.6,
+   "score_base": 7.6,
+   "source_weight": 1.0,
+   "corroborations": 0,
+   "rank": 7,
+   "published_local": "31 Dec 2026, 20:27"
+  },
+  {
+   "candidate_id": 14,
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "source": "Hacker News",
+   "published": "2026-12-31T16:22:24Z",
+   "type": "product",
+   "summary": "A developer posted evidence on X, covered by Tom's Hardware, that Claude Desktop sent plaintext chat titles to a third-party tracker called Sift through a cloaked subdomain. The discussion drew over 400 points and nearly 500 comments on Hacker News.",
+   "why_it_matters": "It suggests Anthropic's data-collection problems with Claude Desktop extend beyond the tracking tool it already disabled, deepening doubts about the app's privacy practices.",
+   "scores": {
+    "relevance": 8,
+    "significance": 7,
     "novelty": 6
    },
    "also_covered_by": [
-    "The Guardian",
-    "Wall Street Journal",
     "Bloomberg",
-    "The Verge",
-    "TechCrunch"
+    "CNBC"
    ],
-   "score": 8.0,
-   "score_base": 6.35,
-   "source_weight": 1.1,
-   "corroborations": 3,
-   "rank": 9,
-   "published_local": "29 Dec 2026, 23:24"
+   "score": 7.5,
+   "score_base": 7.1,
+   "source_weight": 0.9,
+   "corroborations": 2,
+   "rank": 8,
+   "published_local": "31 Dec 2026, 17:22"
   },
   {
-   "candidate_id": 165,
-   "title": "Ant Group's Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech",
-   "url": "https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "published": "2026-12-29T14:21:00Z",
-   "type": "funding",
-   "summary": "Robbyant, a Shanghai-based humanoid robotics company backed by Ant Group, raised around $900 million in its latest funding round, with more than 20 investors participating. The round underscores continued large-scale investor interest in humanoid robot development out of China.",
-   "why_it_matters": "It's one of the largest funding rounds in humanoid robotics this year, highlighting China's growing push into embodied AI.",
+   "candidate_id": 17,
+   "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "source": "MIT News",
+   "published": "2026-12-31T16:00:00Z",
+   "type": "research",
+   "summary": "MIT researchers developed an AI-powered way to simulate how microstructural defects affect the superconducting magnets used in smaller fusion reactors.",
+   "why_it_matters": "Better magnet design could help clear a key bottleneck toward smaller, more practical commercial fusion reactors.",
+   "scores": {
+    "relevance": 8,
+    "significance": 7,
+    "novelty": 7
+   },
+   "also_covered_by": [],
+   "score": 7.3,
+   "score_base": 7.35,
+   "source_weight": 1.0,
+   "corroborations": 0,
+   "rank": 9,
+   "published_local": "31 Dec 2026, 17:00"
+  },
+  {
+   "candidate_id": 32,
+   "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+   "source": "Bloomberg",
+   "published": "2026-12-31T12:02:01Z",
+   "type": "product",
+   "summary": "Bloomberg reports that Meta is betting on its consumer AI agent, Muse, as a new way for people to engage online, positioning it as the company's next big AI push.",
+   "why_it_matters": "It shows Meta doubling down on consumer AI agents as a core strategic bet, competing directly with similar agent pushes from OpenAI and Google.",
    "scores": {
     "relevance": 8,
     "significance": 6,
-    "novelty": 6
+    "novelty": 5
    },
    "also_covered_by": [],
-   "score": 7.5,
-   "score_base": 6.7,
+   "score": 7.2,
+   "score_base": 6.45,
    "source_weight": 1.2,
    "corroborations": 0,
    "rank": 10,
-   "published_local": "29 Dec 2026, 15:21"
+   "published_local": "31 Dec 2026, 13:02"
   }
  ],
  "posts": []
