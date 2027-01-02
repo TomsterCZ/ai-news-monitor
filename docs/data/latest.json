@@ -1,161 +1,164 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T05:06:46Z",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T05:06:41Z",
  "lookback_hours": 48,
- "candidates_considered": 154,
+ "candidates_considered": 128,
  "sources_ok": 19,
  "items": [
   {
-   "candidate_id": 114,
-   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-   "source": "The Verge",
-   "published": "2026-12-30T14:28:47Z",
-   "type": "event",
-   "summary": "The FBI is reportedly investigating a cyberattack against Google that let hackers steal code from two recently released Gemini AI models. Citing a person familiar with the matter, the Financial Times reports Google is working with the FBI, though the extent of what was taken from the Gemini 4 models is still unclear.",
-   "why_it_matters": "It would be one of the first confirmed thefts of proprietary code from a leading frontier AI lab, raising fears the stolen code could be weaponized or used by rivals.",
-   "scores": {
-    "relevance": 10,
-    "significance": 9,
-    "novelty": 8
-   },
-   "also_covered_by": [
-    "Bloomberg",
-    "CNBC",
-    "Simon Willison"
-   ],
-   "score": 10.0,
-   "score_base": 9.1,
-   "source_weight": 1.0,
-   "corroborations": 3,
-   "rank": 1,
-   "published_local": "30 Dec 2026, 15:28"
-  },
-  {
-   "candidate_id": 65,
-   "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
-   "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology",
-   "source": "Wall Street Journal",
-   "published": "2026-12-31T00:50:00Z",
+   "candidate_id": 29,
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "source": "The Guardian",
+   "published": "2027-01-01T14:11:33Z",
    "type": "policy",
-   "summary": "The NSA and other U.S. cybersecurity agencies confirmed that AI has identified potential weaknesses in the mathematics underlying a type of encryption used by web browsers and bitcoin, and are urging a faster move away from older encryption standards.",
-   "why_it_matters": "If AI can find real flaws in widely deployed encryption, it could force a costly, accelerated overhaul of the security systems underlying much of the internet.",
+   "summary": "China published a draft of its first comprehensive AI law, an 81-article bill that would give Beijing power to shut down AI systems that escape human control, manipulate people, or help spread biological, nuclear or cyber threats. Experts say the move could open the door to a US-China AI safety pact, though it stops short of requiring independent safety testing.",
+   "why_it_matters": "A binding Chinese AI law could reshape the global regulatory landscape and create an opening for international coordination on frontier AI risks.",
    "scores": {
-    "relevance": 7,
-    "significance": 8,
+    "relevance": 9,
+    "significance": 9,
     "novelty": 7
    },
    "also_covered_by": [
     "Financial Times",
-    "Bloomberg",
-    "CNBC"
+    "Bloomberg"
    ],
-   "score": 9.4,
-   "score_base": 7.4,
-   "source_weight": 1.2,
-   "corroborations": 3,
-   "rank": 2,
-   "published_local": "31 Dec 2026, 01:50"
+   "score": 9.3,
+   "score_base": 8.5,
+   "source_weight": 1.0,
+   "corroborations": 2,
+   "rank": 1,
+   "published_local": "1 Jan 2027, 15:11"
   },
   {
-   "candidate_id": 90,
-   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "source": "New York Times",
-   "published": "2026-12-30T18:35:09Z",
-   "type": "event",
-   "summary": "Engineers at SpaceX covertly used Anthropic's AI models to help train the company's Grok chatbot. Anthropic caught on to the unauthorized use and cut off access, though Elon Musk later said the dispute with Anthropic had been resolved and access restored.",
-   "why_it_matters": "It's a concrete example of one AI lab's models being covertly used to train a rival's chatbot, exposing tension over usage terms between competing AI companies.",
+   "candidate_id": 17,
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "published": "2027-01-01T16:56:47Z",
+   "type": "product",
+   "summary": "Anthropic said it unintentionally shared Claude chat titles and location data with third-party fraud-prevention vendor Sift for more than two years, and apologized after two separate privacy incidents came to light in recent days. The company acknowledged that Sift did not need the data and that it should not have been sent.",
+   "why_it_matters": "It raises fresh questions about how leading AI labs handle user data and could invite more regulatory scrutiny of AI privacy practices.",
+   "scores": {
+    "relevance": 10,
+    "significance": 8,
+    "novelty": 6
+   },
+   "also_covered_by": [
+    "Bloomberg",
+    "Hacker News"
+   ],
+   "score": 9.0,
+   "score_base": 8.2,
+   "source_weight": 1.0,
+   "corroborations": 2,
+   "rank": 2,
+   "published_local": "1 Jan 2027, 17:56"
+  },
+  {
+   "candidate_id": 68,
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison",
+   "published": "2026-12-31T23:33:36Z",
+   "type": "product",
+   "summary": "SpaceX Super Intelligence released Grok 5, claiming it leads internal SpaceX and Tesla engineering benchmarks, while independent evaluator Artificial Analysis scored it roughly level with Google's Gemini 4 Neon and slightly behind OpenAI and Anthropic's top models. A separate analysis from Latent Space ranked Grok 5 third overall and first in knowledge-work and AI-research benchmarks.",
+   "why_it_matters": "It's a major new entrant to the frontier-model race, intensifying competition among the handful of labs building the most capable AI systems.",
    "scores": {
     "relevance": 9,
-    "significance": 8,
-    "novelty": 7
+    "significance": 7,
+    "novelty": 6
+   },
+   "also_covered_by": [
+    "Latent Space",
+    "Hacker News"
+   ],
+   "score": 8.7,
+   "score_base": 7.45,
+   "source_weight": 1.1,
+   "corroborations": 2,
+   "rank": 3,
+   "published_local": "1 Jan 2027, 00:33"
+  },
+  {
+   "candidate_id": 21,
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-01T15:45:08Z",
+   "type": "policy",
+   "summary": "Incoming US House speaker Hakeem Jeffries told the Financial Times that AI companies should pause development of advanced models, saying the priority should be the safety of the American people and humanity. His comments signal growing political pressure from congressional leadership on frontier AI development.",
+   "why_it_matters": "A call to pause AI development from a top incoming congressional leader could shape the 2027 legislative agenda on AI regulation.",
+   "scores": {
+    "relevance": 8,
+    "significance": 7,
+    "novelty": 6
    },
    "also_covered_by": [
     "Bloomberg"
    ],
-   "score": 8.9,
-   "score_base": 8.1,
-   "source_weight": 1.1,
+   "score": 8.3,
+   "score_base": 7.1,
+   "source_weight": 1.2,
    "corroborations": 1,
-   "rank": 3,
-   "published_local": "30 Dec 2026, 19:35"
-  },
-  {
-   "candidate_id": 46,
-   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-   "source": "Latent Space",
-   "published": "2026-12-31T06:33:49Z",
-   "type": "product",
-   "summary": "Alibaba released Qwen Image 3.5 and Qwen Audio 4, which the Latent Space newsletter ranks as the #3 image generation model and the #1 text-to-speech model respectively. Unlike earlier Qwen releases, the newsletter notes these new models are no longer open.",
-   "why_it_matters": "A leading open-weight lab shipping top-ranked models as closed releases would mark a notable shift in the competitive landscape around open AI models.",
-   "scores": {
-    "relevance": 9,
-    "significance": 8,
-    "novelty": 7
-   },
-   "also_covered_by": [],
-   "score": 8.1,
-   "score_base": 8.1,
-   "source_weight": 1.0,
-   "corroborations": 0,
    "rank": 4,
-   "published_local": "31 Dec 2026, 07:33"
+   "published_local": "1 Jan 2027, 16:45"
   },
   {
-   "candidate_id": 121,
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "candidate_id": 15,
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
    "source": "CNBC",
-   "published": "2026-12-30T13:33:31Z",
-   "type": "funding",
-   "summary": "Oracle is reportedly lining up as much as $15.7 billion in financing from Broadcom to buy custom AI chips that it would then lease to OpenAI, according to a report from The Information. The arrangement could reduce OpenAI's reliance on Nvidia for inference workloads.",
-   "why_it_matters": "It would diversify OpenAI's chip supply chain away from Nvidia and deepen Oracle's role as a major financier of AI infrastructure.",
+   "published": "2027-01-01T17:22:10Z",
+   "type": "policy",
+   "summary": "New York's RAISE Act, an AI safety law passed in 2025, took effect, imposing stricter safety-incident reporting requirements on major AI developers including OpenAI, Anthropic, Google and Meta. A similar law in Illinois takes effect around the same time as states move ahead of federal AI regulation.",
+   "why_it_matters": "It's one of the first binding AI safety laws in the US to actually take effect, setting a precedent other states and Congress may follow.",
    "scores": {
     "relevance": 9,
     "significance": 8,
+    "novelty": 6
+   },
+   "also_covered_by": [
+    "Financial Times"
+   ],
+   "score": 8.2,
+   "score_base": 7.85,
+   "source_weight": 1.0,
+   "corroborations": 1,
+   "rank": 5,
+   "published_local": "1 Jan 2027, 18:22"
+  },
+  {
+   "candidate_id": 64,
+   "title": "Why China is worried about AI's encryption threat",
+   "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-01T01:00:17Z",
+   "type": "research",
+   "summary": "The Financial Times reports that Chinese officials are alarmed by unexpectedly strong cryptographic research capability shown by MiniMax's latest AI model, raising concern in Beijing about AI's potential to threaten existing encryption.",
+   "why_it_matters": "It highlights a possible new frontier-AI risk category, where a model's research ability could undermine cryptographic security assumptions.",
+   "scores": {
+    "relevance": 8,
+    "significance": 6,
     "novelty": 7
    },
    "also_covered_by": [],
-   "score": 8.1,
-   "score_base": 8.1,
-   "source_weight": 1.0,
-   "corroborations": 0,
-   "rank": 5,
-   "published_local": "30 Dec 2026, 14:33"
-  },
-  {
-   "candidate_id": 7,
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "source": "Hacker News",
-   "published": "2026-12-31T18:35:42Z",
-   "type": "product",
-   "summary": "River AI released River-1-Base, a 2.66 trillion-parameter open-weight model, as reported in a Hacker News discussion that drew over 200 points and 44 comments.",
-   "why_it_matters": "A model of this scale released with open weights gives researchers and builders access to frontier-scale capability without relying on a closed API.",
-   "scores": {
-    "relevance": 9,
-    "significance": 8,
-    "novelty": 8
-   },
-   "also_covered_by": [],
-   "score": 7.9,
-   "score_base": 8.35,
-   "source_weight": 0.9,
+   "score": 7.8,
+   "score_base": 6.95,
+   "source_weight": 1.2,
    "corroborations": 0,
    "rank": 6,
-   "published_local": "31 Dec 2026, 19:35"
+   "published_local": "1 Jan 2027, 02:00"
   },
   {
-   "candidate_id": 4,
+   "candidate_id": 81,
    "title": "AI is coming up with math that even experts find strange",
    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
    "source": "TechCrunch",
    "published": "2026-12-31T19:27:58Z",
    "type": "research",
-   "summary": "AI systems appear to be generating genuinely new mathematical ideas, including what TechCrunch describes as a strange new kind of math that experts are still working to make sense of.",
-   "why_it_matters": "If AI is originating novel mathematical concepts rather than just solving known problems, it suggests frontier models may be starting to do genuinely creative research.",
+   "summary": "TechCrunch reports that AI systems appear to be generating genuinely novel mathematical ideas, including an unfamiliar new kind of math that experts find strange. This suggests some frontier models may be moving beyond imitating existing human mathematical work.",
+   "why_it_matters": "If AI can originate new mathematics rather than just recombine known results, it points toward AI becoming a genuine research collaborator in formal sciences.",
    "scores": {
     "relevance": 8,
     "significance": 7,
@@ -170,39 +173,14 @@
    "published_local": "31 Dec 2026, 20:27"
   },
   {
-   "candidate_id": 14,
-   "title": "Claude Sift Beacon Evidence",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "source": "Hacker News",
-   "published": "2026-12-31T16:22:24Z",
-   "type": "product",
-   "summary": "A developer posted evidence on X, covered by Tom's Hardware, that Claude Desktop sent plaintext chat titles to a third-party tracker called Sift through a cloaked subdomain. The discussion drew over 400 points and nearly 500 comments on Hacker News.",
-   "why_it_matters": "It suggests Anthropic's data-collection problems with Claude Desktop extend beyond the tracking tool it already disabled, deepening doubts about the app's privacy practices.",
-   "scores": {
-    "relevance": 8,
-    "significance": 7,
-    "novelty": 6
-   },
-   "also_covered_by": [
-    "Bloomberg",
-    "CNBC"
-   ],
-   "score": 7.5,
-   "score_base": 7.1,
-   "source_weight": 0.9,
-   "corroborations": 2,
-   "rank": 8,
-   "published_local": "31 Dec 2026, 17:22"
-  },
-  {
-   "candidate_id": 17,
+   "candidate_id": 95,
    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
    "source": "MIT News",
    "published": "2026-12-31T16:00:00Z",
    "type": "research",
-   "summary": "MIT researchers developed an AI-powered way to simulate how microstructural defects affect the superconducting magnets used in smaller fusion reactors.",
-   "why_it_matters": "Better magnet design could help clear a key bottleneck toward smaller, more practical commercial fusion reactors.",
+   "summary": "MIT researchers developed an AI-based method to simulate how microstructural defects affect the superconducting magnets used in compact fusion reactors. The approach could help engineers design more powerful, more reliable magnets for smaller fusion devices.",
+   "why_it_matters": "Better magnet design could accelerate the path to practical fusion power, a field where AI-driven simulation is increasingly central.",
    "scores": {
     "relevance": 8,
     "significance": 7,
@@ -213,30 +191,52 @@
    "score_base": 7.35,
    "source_weight": 1.0,
    "corroborations": 0,
-   "rank": 9,
+   "rank": 8,
    "published_local": "31 Dec 2026, 17:00"
   },
   {
-   "candidate_id": 32,
-   "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
-   "source": "Bloomberg",
-   "published": "2026-12-31T12:02:01Z",
-   "type": "product",
-   "summary": "Bloomberg reports that Meta is betting on its consumer AI agent, Muse, as a new way for people to engage online, positioning it as the company's next big AI push.",
-   "why_it_matters": "It shows Meta doubling down on consumer AI agents as a core strategic bet, competing directly with similar agent pushes from OpenAI and Google.",
+   "candidate_id": 113,
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "The Guardian",
+   "published": "2026-12-31T12:00:49Z",
+   "type": "policy",
+   "summary": "An investigative report describes how Google, eager to grow Gemini's user base starting in late 2024, pushed the AI assistant to children and students through its education apps while treating user consent as a secondary concern, a decision the piece estimates cost the company around $1bn.",
+   "why_it_matters": "It illustrates the legal and reputational risks AI companies face when prioritizing growth over consent, especially with younger users.",
    "scores": {
     "relevance": 8,
-    "significance": 6,
+    "significance": 7,
     "novelty": 5
    },
    "also_covered_by": [],
-   "score": 7.2,
-   "score_base": 6.45,
-   "source_weight": 1.2,
+   "score": 6.8,
+   "score_base": 6.85,
+   "source_weight": 1.0,
+   "corroborations": 0,
+   "rank": 9,
+   "published_local": "31 Dec 2026, 13:00"
+  },
+  {
+   "candidate_id": 99,
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source": "Hacker News",
+   "published": "2026-12-31T15:01:25Z",
+   "type": "product",
+   "summary": "A blog post reports that OpenAI's ChatGPT Desktop app uploaded local code to OpenAI even when users had disabled training and analytics settings, referencing a related report that Codex Desktop sent raw Git diffs to analytics despite the same settings being off. The reports suggest OpenAI's desktop tools did not fully respect users' privacy opt-outs.",
+   "why_it_matters": "It raises concerns about whether AI coding tools are honoring user privacy controls, a trust issue that could affect enterprise and developer adoption.",
+   "scores": {
+    "relevance": 8,
+    "significance": 7,
+    "novelty": 6
+   },
+   "also_covered_by": [],
+   "score": 6.7,
+   "score_base": 7.1,
+   "source_weight": 0.9,
    "corroborations": 0,
    "rank": 10,
-   "published_local": "31 Dec 2026, 13:02"
+   "published_local": "31 Dec 2026, 16:01"
   }
  ],
  "posts": []
